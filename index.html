@@ -1,0 +1,1890 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wird</title>
+<meta name="theme-color" content="#0a1512">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wird">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/icon-180.png">
+<link rel="icon" href="./assets/icon-192.png">
+<style>html{background:#0a1512}</style>
+<script src="./assets/engine-cbe04254e3.js"></script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('./sw.js'));</script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Manrope';font-weight:200 800;font-display:swap;src:url(./assets/manrope-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}
+@font-face{font-family:'Manrope';font-weight:200 800;font-display:swap;src:url(./assets/manrope-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020-2021}
+/* our own copies (Amiri, OFL): without this font some letters of the ayahs do not show at all */
+@font-face{font-family:'Wird Quran';src:url('./assets/b70750df2839134e96f99c1fb51dc1eb.woff2') format('woff2');font-display:block}
+@font-face{font-family:'Wird Amiri';src:url('./assets/8609a9838c8e33466cedf6cdb15d09c3.woff2') format('woff2');font-display:block}
+html{font-size:min(calc(100vw/144),calc(100vh/81))}
+body{margin:0;background:#2b251e;overflow:hidden}
+.hv{--grad:linear-gradient(135deg,#e3fbb0 0%,#8ef0d6 45%,#3cc4b4 100%);--m2:#7ee8d0;--m3:#3cc4b4;--mu:rgba(255,255,255,.86);--out:cubic-bezier(.16,1,.3,1);--ease:cubic-bezier(.65,0,.35,1);--spring:cubic-bezier(.34,1.56,.64,1);position:relative;height:100vh;overflow:hidden;perspective:1600px;background:#2b251e;color:#fff;font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+:where(.hv) button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cursor:pointer}
+.hv :focus-visible{outline:2px solid #e3fbb0;outline-offset:3px}
+.hv-ic{width:2.2rem;height:2.2rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+.hv-glass{backdrop-filter:blur(28px) saturate(1.35);-webkit-backdrop-filter:blur(28px) saturate(1.35);border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 3rem 8rem -3rem rgba(30,28,20,.45)}
+
+.hv-room{position:absolute;inset:-3%;transform:scale(1.04);overflow:hidden;animation:hvRoom 1.8s var(--out) both}
+@keyframes hvRoom{from{filter:blur(24px) brightness(.8)}to{filter:blur(0) brightness(1)}}
+.hv-r{position:absolute;pointer-events:none}
+.hv-wall{inset:0;background:linear-gradient(180deg,#463d33 0%,#6d5f4d 26%,#857560 56%,#76664f 70.5%,#5a4a38 71%,#4a3b2c 84%,#3a2e23 100%)}
+.hv-planks{left:-20%;right:-20%;top:71%;bottom:-10%;background:repeating-linear-gradient(90deg,rgba(0,0,0,.2) 0 2px,transparent 2px 7rem);transform:perspective(40rem) rotateX(58deg);transform-origin:50% 0;opacity:.55}
+.hv-bloom{left:-8%;top:-12%;width:62%;height:74%;background:radial-gradient(closest-side,rgba(255,236,196,.5),transparent);mix-blend-mode:screen}
+.hv-winl{left:9%;top:13%;width:38%;height:50%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;transform:skew(-16deg,5deg);filter:blur(1.1rem);mix-blend-mode:screen;animation:hvDrift 22s ease-in-out infinite alternate}
+.hv-winl i{background:rgba(255,224,168,.55);border-radius:.4rem}
+@keyframes hvDrift{from{transform:skew(-16deg,5deg) translateX(0);opacity:.82}to{transform:skew(-16deg,5deg) translateX(2.4rem);opacity:1}}
+.hv-flr{left:12%;top:76%;width:40%;height:12%;background:linear-gradient(90deg,rgba(255,220,160,.42),rgba(255,220,160,.16));transform:skewX(-42deg);filter:blur(1.4rem);mix-blend-mode:screen}
+.hv-leaves{left:5%;top:6%;width:46%;height:62%;opacity:.34;filter:blur(.35rem);mix-blend-mode:multiply;transform-origin:0 0;animation:hvSway 7s ease-in-out infinite alternate}
+@keyframes hvSway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+.hv-curt{left:0;top:-2%;width:15%;height:104%;background:repeating-linear-gradient(90deg,rgba(255,247,230,.34) 0 1.6rem,rgba(255,247,230,.12) 1.6rem 3.2rem,rgba(255,247,230,.26) 3.2rem 4.4rem);-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent);mask-image:linear-gradient(90deg,#000 55%,transparent);transform-origin:50% 0;animation:hvCurt 8s ease-in-out infinite alternate}
+@keyframes hvCurt{from{transform:skewX(0)}to{transform:skewX(1.6deg)}}
+.hv-sofa{left:47%;width:38%;top:52%;height:22%}
+.hv-sofa i{position:absolute;border-radius:2.6rem;background:#8d8676}
+.hv-sofa i:nth-child(1){left:4%;right:4%;top:0;height:58%;background:#968f7e}
+.hv-sofa i:nth-child(2){left:0;right:0;top:44%;height:46%;box-shadow:0 2.4rem 4rem rgba(0,0,0,.35)}
+.hv-sofa i:nth-child(3){left:-3%;width:12%;top:30%;height:62%;background:#837c6c}
+.hv-sofa i:nth-child(4){right:-3%;width:12%;top:30%;height:62%;background:#837c6c}
+.hv-plant{right:.5%;top:30%;width:15%;height:46%;transform-origin:50% 100%;animation:hvPlant 9s ease-in-out infinite alternate}
+@keyframes hvPlant{from{transform:rotate(-.8deg)}to{transform:rotate(.8deg)}}
+.hv-mote{position:absolute;border-radius:50%;background:rgba(255,243,216,.95);filter:blur(1px);pointer-events:none;animation:hvM0 18s linear infinite}
+.hv-mote.m1{animation-name:hvM1}.hv-mote.m2{animation-name:hvM2}.hv-mote.m3{animation-name:hvM3}
+@keyframes hvM0{0%{transform:translate(0,0);opacity:0}12%{opacity:.9}80%{opacity:.6}100%{transform:translate(3rem,-24rem);opacity:0}}
+@keyframes hvM1{0%{transform:translate(0,0);opacity:0}12%{opacity:.9}80%{opacity:.6}100%{transform:translate(-2.4rem,-20rem);opacity:0}}
+@keyframes hvM2{0%{transform:translate(0,0);opacity:0}12%{opacity:.9}80%{opacity:.6}100%{transform:translate(5rem,-26rem);opacity:0}}
+@keyframes hvM3{0%{transform:translate(0,0);opacity:0}12%{opacity:.9}80%{opacity:.6}100%{transform:translate(-4rem,-22rem);opacity:0}}
+.hv-sun{inset:0;background:radial-gradient(40% 50% at 18% 30%,rgba(255,236,190,.35),transparent 70%);mix-blend-mode:soft-light;transition:opacity .6s}
+.hv-vig{inset:0;background:radial-gradient(ellipse 80% 75% at 50% 45%,transparent 50%,rgba(18,16,10,.6))}
+.hv-dim{inset:0;background:#1b1a14;transition:opacity 1s}
+
+.hv-ui{position:absolute;inset:0;perspective:1600px}
+.hv-orn{position:absolute;top:3.2rem;height:6rem;box-sizing:border-box;border-radius:99px;display:flex;align-items:center;gap:1.2rem;background:rgba(56,60,53,.42);font-weight:600;animation:hvDrop .9s var(--spring) .8s both}
+.hv-brand{left:4rem;padding:0 2.4rem 0 .8rem;font-size:1.9rem;font-weight:700;letter-spacing:-.01em}
+.hv-streak{right:4rem;padding:0 2.2rem 0 .8rem;font-size:1.4rem}
+.hv-streak b{font-weight:800;display:inline-block}
+.hv-mk{width:4.4rem;height:4.4rem;border-radius:50%;background:var(--grad);color:#0b3b35;display:grid;place-items:center;flex:none}
+.hv-sep{width:1px;height:2.4rem;background:rgba(255,255,255,.28)}
+.ptA{animation:hvPtA .6s var(--spring)}.ptB{animation:hvPtB .6s var(--spring)}
+@keyframes hvPtA{50%{transform:scale(1.25)}}@keyframes hvPtB{50%{transform:scale(1.25)}}
+@keyframes hvDrop{from{transform:translateY(-4rem);opacity:0}}
+.hv-tabsw{position:absolute;top:3.2rem;left:50%;transform:translateX(-50%)}
+.hv-tabs{position:relative;height:6rem;box-sizing:border-box;padding:.6rem;border-radius:99px;display:flex;align-items:center;gap:.4rem;background:rgba(56,60,53,.42);animation:hvDrop .9s var(--spring) .7s both}
+.hv-tab{position:relative;z-index:1;height:4.8rem;padding:0 2.1rem 0 1.7rem;border-radius:99px;display:flex;align-items:center;gap:.9rem;font-size:1.45rem;font-weight:600;color:#fff;white-space:nowrap;transition:color .45s}
+.hv-tab.on{color:#1b1d19}
+.hv-ind{position:absolute;top:.6rem;height:4.8rem;border-radius:99px;background:#fff;box-shadow:0 .6rem 1.8rem rgba(0,0,0,.2);transition:left .7s var(--spring),width .7s var(--spring)}
+.hv-plus{position:relative;z-index:1;width:4.8rem;height:4.8rem;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);transition:transform .5s var(--spring)}
+.hv-plus:hover{transform:rotate(90deg)}
+
+.hv-win{position:absolute;left:16.1rem;top:11.2rem;width:111.8rem;height:63.4rem;border-radius:4.2rem;background:rgba(40,44,38,.66);animation:hvWin 1.4s var(--out) .25s both}
+@keyframes hvWin{from{transform:translateZ(-260px) translateY(6rem) scale(.9);opacity:0}}
+.hv-card{position:absolute;box-sizing:border-box;border-radius:2.8rem;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);overflow:hidden}
+.rise{animation:hvRise .9s var(--out) both}
+@keyframes hvRise{from{transform:translateY(2.4rem);filter:blur(8px);opacity:0}}
+.dipA{animation:hvDipA .65s var(--ease) both}.dipB{animation:hvDipB .65s var(--ease) both}
+@keyframes hvDipA{50%{transform:translateY(.7rem) scale(.985)}}@keyframes hvDipB{50%{transform:translateY(.7rem) scale(.985)}}
+.c-tile{left:2.2rem;top:1.8rem;width:53.6rem;height:27rem;z-index:2;transition:width .8s var(--ease),height .8s var(--ease)}
+.c-tile.tx{width:107.4rem;height:59.8rem;z-index:6}
+.c-dial{left:57.8rem;top:1.8rem;width:51.8rem;height:40.2rem}
+.c-sess{left:2.2rem;top:30.6rem;width:53.6rem;height:23rem;padding:2rem;display:flex;flex-direction:column}
+.c-back{left:30.2rem;top:54.8rem;width:25.6rem;height:7rem;border-radius:99px}
+.c-bright{left:2.2rem;top:54.8rem;width:25.6rem;height:7rem;border-radius:99px}
+.c-player{left:57.8rem;top:43.6rem;width:51.8rem;height:18.2rem;padding:1.6rem;display:flex;gap:2rem}
+
+.hv-mus{position:absolute;inset:0;overflow:hidden;background:radial-gradient(120% 95% at 50% 0%,#1f4b43 0%,#11261f 58%,#0a1512 100%)}
+.hv-pat{position:absolute;inset:-10%;background-image:repeating-linear-gradient(45deg,rgba(142,240,214,.06) 0 1px,transparent 1px 2.6rem),repeating-linear-gradient(-45deg,rgba(142,240,214,.06) 0 1px,transparent 1px 2.6rem);animation:hvKb 26s ease-in-out infinite alternate}
+@keyframes hvKb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-2%,-1.5%)}}
+.hv-frame{position:absolute;inset:1.2rem;border:1px solid rgba(233,199,123,.32);border-radius:1.9rem;pointer-events:none}
+.hv-ayat{position:absolute;top:5.8rem;left:3.6rem;right:3.6rem;bottom:6.4rem;overflow:hidden;font-family:'Wird Quran','Wird Amiri',serif;font-size:2.4rem;line-height:2.2;color:#f4ecd6;text-align:justify;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent);mask-image:linear-gradient(180deg,#000 72%,transparent)}
+.hv-ayat p{margin:0}
+.hv-basm{text-align:center;color:#e9c77b}
+.hv-tg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,11,9,.55),transparent 24%,transparent 68%,rgba(5,11,9,.8));pointer-events:none}
+.hv-live{position:absolute;left:1.8rem;top:1.6rem;height:3.4rem;box-sizing:border-box;padding:0 1.4rem 0 1.1rem;border-radius:99px;display:flex;align-items:center;gap:.8rem;font-size:1.3rem;font-weight:600;background:rgba(20,28,25,.45)}
+.hv-dot{width:.9rem;height:.9rem;border-radius:50%;background:var(--m2);animation:hvPulse 1.8s ease-out infinite}
+@keyframes hvPulse{0%{box-shadow:0 0 0 0 rgba(126,232,208,.75)}100%{box-shadow:0 0 0 1.1rem rgba(126,232,208,0)}}
+.hv-rec{position:absolute;right:2.2rem;top:2.5rem;font-size:1.2rem;font-weight:700;letter-spacing:.14em;color:rgba(255,255,255,.9);font-variant-numeric:tabular-nums}
+.hv-cap{position:absolute;left:2.4rem;bottom:2rem}
+.hv-cap b,.hv-ft b{display:block;font-size:2rem;font-weight:700;line-height:1.25}
+.hv-cap em,.hv-ft em,.hv-sct em{display:block;font-style:normal;font-size:1.3rem;color:var(--mu);margin-top:.2rem}
+.hv-exp{position:absolute;right:1.8rem;bottom:1.8rem;width:3.8rem;height:3.8rem;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14)}
+.hv-hit{position:absolute;inset:0;z-index:2;border-radius:2.8rem}
+.hv-cur{position:absolute;inset:0;z-index:3;background:#0b1311;clip-path:inset(100% 0 0 0);pointer-events:none}
+.curA{animation:hvCurA 1s var(--ease)}.curB{animation:hvCurB 1s var(--ease)}
+@keyframes hvCurA{0%{clip-path:inset(0 0 100% 0)}45%,55%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(100% 0 0 0)}}
+@keyframes hvCurB{0%{clip-path:inset(0 0 100% 0)}45%,55%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(100% 0 0 0)}}
+.hv-rl{display:inline-block;height:1.25em;line-height:1.25em;overflow:hidden;vertical-align:bottom}
+.hv-st{display:flex;flex-direction:column;transform:translateY(-50%)}
+.hv-st>span{display:block;height:1.25em;white-space:nowrap}
+.rollA{animation:hvRollA .75s var(--out) both}.rollB{animation:hvRollB .75s var(--out) both}
+@keyframes hvRollA{from{transform:translateY(0)}to{transform:translateY(-50%)}}@keyframes hvRollB{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+
+.hv-dh{position:absolute;left:2.6rem;right:2.4rem;top:2.4rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.hv-dt{margin:0;font-size:2.6rem;font-weight:600;line-height:1.25;display:flex;white-space:nowrap}
+.hv-chip{margin-top:.9rem;display:inline-flex;align-items:center;gap:.7rem;height:2.8rem;padding:0 1.2rem;border-radius:99px;background:rgba(255,255,255,.1);font-size:1.25rem;font-weight:600}
+.hv-chip i{width:.8rem;height:.8rem;border-radius:50%}
+.hv-gear{width:4.4rem;height:4.4rem;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);transition:transform .6s var(--spring);flex:none}
+.hv-gear:hover{transform:rotate(120deg)}
+.hv-ring{position:absolute;left:50%;top:8.4rem;width:26rem;height:26rem;margin-left:-13rem}
+.hv-ring svg{width:100%;height:100%;overflow:visible;touch-action:none;cursor:grab;transition:filter .5s,opacity .5s}
+.hv-ring.off svg{filter:grayscale(1);opacity:.4;cursor:default}
+.hv-ring:has(.hv-sr:focus-visible) svg{outline:2px solid #e3fbb0;outline-offset:.4rem;border-radius:50%}
+.hv-pw{position:absolute;left:50%;top:50%;width:6.4rem;height:6.4rem;margin:-3.2rem 0 0 -3.2rem;border-radius:50%;background:#1d201c;display:grid;place-items:center;color:var(--m2);transition:box-shadow .5s,color .4s}
+.hv-pw.on{box-shadow:0 0 0 .7rem rgba(126,232,208,.16),0 0 3.4rem rgba(126,232,208,.5)}
+.hv-pw:not(.on){color:rgba(255,255,255,.6)}
+.hv-sr{position:absolute;left:50%;top:50%;width:1px;height:1px;margin:0;opacity:0;pointer-events:none}
+.hv-big{position:absolute;left:0;right:0;top:30.4rem;text-align:center;font-size:4.6rem;font-weight:700;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.hv-big small{font-size:1.5rem;font-weight:600;letter-spacing:0;color:var(--mu);margin-left:.6rem}
+.hv-fin{position:absolute;left:2rem;right:2rem;top:35.8rem;text-align:center;font-size:1.35rem;color:var(--mu)}
+
+.spinA{animation:hvSpinA 2.4s var(--out)}.spinB{animation:hvSpinB 2.4s var(--out)}
+@keyframes hvSpinA{to{transform:rotate(720deg)}}@keyframes hvSpinB{to{transform:rotate(720deg)}}
+.ripA{animation:hvRipA 1s var(--out)}.ripB{animation:hvRipB 1s var(--out)}
+@keyframes hvRipA{from{transform:scale(0);opacity:.9}to{transform:scale(20);opacity:0}}@keyframes hvRipB{from{transform:scale(0);opacity:.9}to{transform:scale(20);opacity:0}}
+
+.hv-row{display:flex;align-items:flex-start;gap:.8rem}
+.hv-ci{width:4.6rem;height:4.6rem;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);flex:none}
+.hv-ci.lt{background:#fff;color:#1b1d19}
+.hv-spin{animation:hvSpin 1.4s linear infinite}
+@keyframes hvSpin{to{transform:rotate(360deg)}}
+.hv-stat{margin-left:auto;font-size:1.45rem;font-weight:700;font-variant-numeric:tabular-nums}
+.hv-bar{margin-top:auto;height:.6rem;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+.hv-bar i{display:block;height:100%;border-radius:99px;background:var(--grad);transition:width 1s linear}
+.hv-foot{margin-top:1.4rem;display:flex;align-items:flex-end;justify-content:space-between;gap:1rem}
+.hv-ft{min-width:0}
+.hv-ft b{font-size:1.9rem}
+.hv-sw{position:relative;width:5.2rem;height:3rem;border-radius:99px;background:rgba(255,255,255,.22);flex:none;transition:background .3s}
+.hv-sw i{position:absolute;top:.3rem;left:.3rem;width:2.4rem;height:2.4rem;border-radius:50%;background:#fff;box-shadow:0 .2rem .6rem rgba(0,0,0,.25);transition:transform .45s var(--spring)}
+.hv-sw.on{background:var(--m3)}
+.hv-sw.on i{transform:translateX(2.2rem)}
+
+.hv-fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--grad)}
+.hv-bv{position:absolute;right:1.4rem;padding:.3rem .9rem;border-radius:99px;background:rgba(20,26,23,.62);color:#fff;top:50%;transform:translateY(-50%);font-size:1.6rem;font-weight:700;font-variant-numeric:tabular-nums;transition:color .3s}
+.hv-bin{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.hv-bn2{position:absolute;left:2rem;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:700}
+.c-bright,.c-back{transition:filter .5s,opacity .5s}
+.c-bright.off,.c-back.off{filter:grayscale(1);opacity:.45}
+.c-bright.off .hv-bin,.c-back.off .hv-bin{cursor:not-allowed}
+.c-bright:has(.hv-bin:focus-visible),.c-back:has(.hv-bin:focus-visible){outline:2px solid #e3fbb0;outline-offset:3px}
+
+.hv-cov{position:relative;width:15rem;height:15rem;border-radius:2rem;overflow:hidden;flex:none}
+.hv-cv{position:absolute;inset:0;display:grid;place-items:center;font-family:'Wird Amiri',serif;font-size:4.2rem;line-height:1;color:#fff;text-shadow:0 .2rem 1.2rem rgba(0,0,0,.35)}
+.hv-cv::after{content:"";position:absolute;inset:.9rem;border:1px solid rgba(255,255,255,.4);border-radius:1.3rem}
+.wA{animation:hvWA .9s var(--ease) both}.wB{animation:hvWB .9s var(--ease) both}
+@keyframes hvWA{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes hvWB{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.hv-pr{flex:1;min-width:0;display:flex;flex-direction:column}
+.hv-ptop{display:flex;align-items:center;justify-content:space-between;gap:.6rem 1rem;flex-wrap:wrap}
+.hv-np{height:3rem;box-sizing:border-box;padding:0 1.2rem 0 .4rem;border-radius:99px;display:flex;align-items:center;gap:.8rem;font-size:1.2rem;font-weight:600;background:rgba(255,255,255,.12)}
+.hv-nb{width:2.2rem;height:2.2rem;border-radius:50%;background:var(--m2);color:#0b3b35;display:grid;place-items:center}
+.hv-nb svg{width:1.4rem;height:1.4rem}
+.hv-eq{display:flex;align-items:flex-end;gap:2px;height:1.2rem}
+.hv-eq i{width:3px;height:100%;border-radius:1px;background:var(--m2);transform-origin:50% 100%;animation:hvEq .9s ease-in-out infinite alternate}
+.hv-eq i:nth-child(2){animation-delay:-.35s}.hv-eq i:nth-child(3){animation-delay:-.7s}
+.hv-eq.paused i{animation-play-state:paused}
+@keyframes hvEq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.hv-time{font-size:1.3rem;color:var(--mu);font-variant-numeric:tabular-nums}
+.hv-ptl{margin-top:.8rem;font-size:2.2rem;font-weight:700;line-height:1.2}
+.hv-by{font-size:1.35rem;color:var(--mu);line-height:1.35}
+.hv-pbar{position:relative;margin-top:auto;height:.5rem;border-radius:99px;background:rgba(255,255,255,.2)}
+.hv-pbar i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:#fff;transition:width .5s}
+.hv-pin{position:absolute;left:0;top:-1rem;width:100%;height:2.5rem;margin:0;opacity:0;cursor:pointer}
+.hv-pbar:has(.hv-pin:focus-visible){outline:2px solid #e3fbb0;outline-offset:4px}
+.hv-ctl{margin-top:1rem;display:flex;align-items:center;gap:1.4rem}
+.hv-pc{width:3.8rem;height:3.8rem;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12)}
+.hv-pp{width:4.8rem;height:4.8rem;border-radius:50%;background:#fff;color:#1b1d19;display:grid;place-items:center}
+
+.hv-toast{position:absolute;left:50%;bottom:1.4rem;z-index:30;height:5rem;box-sizing:border-box;padding:0 2.2rem 0 .8rem;border-radius:99px;display:flex;align-items:center;gap:1.1rem;font-size:1.45rem;font-weight:600;white-space:nowrap;background:rgba(44,47,42,.62);transform:translate(-50%,170%);opacity:0;transition:transform .7s var(--out),opacity .5s;pointer-events:none}
+.hv-toast.show{transform:translate(-50%,0);opacity:1}
+.hv:has(.fs) .hv-toast{top:9.6rem;bottom:auto}
+.hv:has(.fs) .hv-toast:not(.show){transform:translate(-50%,-60%)}
+.hv-ok{width:3.4rem;height:3.4rem;border-radius:50%;background:var(--grad);color:#0b3b35;display:grid;place-items:center;flex:none}
+
+.hv-win.wsw{animation:hvWinSw .9s var(--out) both}
+@keyframes hvWinSw{from{transform:translateZ(-220px) translateY(3rem) scale(.92);opacity:0}}
+.hv-win.wout{animation:hvWinOut .38s var(--ease) both}
+@keyframes hvWinOut{to{transform:translateZ(-180px) translateY(-1rem) scale(.94);opacity:0}}
+.hv-hrow{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.hv-h3{margin:0;font-size:1.9rem;font-weight:700;line-height:1.25}
+.hv-sub{font-size:1.3rem;color:var(--mu);margin-top:.3rem;line-height:1.35}
+.hv-kick{font-size:1.15rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.92)}
+.hv-bignum{font-size:3rem;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.hv-pill{height:4.4rem;padding:0 1.8rem;border-radius:99px;background:rgba(255,255,255,.12);font-size:1.4rem;font-weight:600;display:inline-flex;align-items:center;gap:.8rem;white-space:nowrap}
+.hv-pill.on{background:#fff;color:#1b1d19}
+.hv-pill.mint{background:var(--grad);color:#0b3b35}
+.hv-step{display:flex;align-items:center;gap:1.6rem;margin-top:1.2rem}
+.hv-stb{width:4.4rem;height:4.4rem;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;flex:none}
+.hv-stv{font-size:3.6rem;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.hv-stv small{font-size:1.4rem;font-weight:600;color:var(--mu);margin-left:.6rem}
+.hz-main,.hz-prog,.hz-pace,.hz-rep,.hz-today,.hr-list,.hr-queue,.hr-pace,.hr-player{padding:2.2rem;display:flex;flex-direction:column}
+
+.hz-main{left:2.2rem;top:1.8rem;width:64rem;height:41.6rem;padding:0}
+.hz-prog{left:68.2rem;top:1.8rem;width:41.4rem;height:25.2rem}
+.hz-pace{left:68.2rem;top:29rem;width:41.4rem;height:14.4rem}
+.hz-rep{left:2.2rem;top:45.4rem;width:64rem;height:16.2rem;flex-direction:row;align-items:center;gap:2.2rem}
+.hz-today{left:68.2rem;top:45.4rem;width:41.4rem;height:16.2rem;justify-content:space-between}
+.hz-in{position:relative;z-index:1;height:100%;box-sizing:border-box;padding:1.8rem 2.4rem 2rem;display:flex;flex-direction:column}
+.hz-top{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.hz-chip{position:static}
+.hz-stage{position:relative;flex:1;min-height:0;display:flex;overflow:auto;padding:1rem 2rem}
+.hz-ayah{margin:auto;font-family:'Wird Quran','Wird Amiri',serif;font-size:3.6rem;line-height:2;color:#f4ecd6;text-align:center;transition:filter .5s,opacity .5s}
+.hz-ayah.hid{filter:blur(1.4rem);opacity:.35}
+.hz-cover{position:absolute;inset:0;display:grid;place-items:center;font-size:1.6rem;font-weight:600;color:#fff;text-align:center}
+.hz-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem}
+.hz-d{width:2.2rem;height:2.2rem;border-radius:50%;font-size:1.05rem;font-weight:700;display:grid;place-items:center;background:rgba(255,255,255,.1);color:#fff;transition:transform .3s var(--spring)}
+.hz-d:hover{transform:scale(1.12)}
+.hz-d.done{background:var(--m2);color:#0b3b35}
+.hz-d.cur{background:#fff;color:#1b1d19;box-shadow:0 0 0 .3rem rgba(227,251,176,.45)}
+.hz-ctl{margin-top:1.4rem;display:flex;align-items:center;gap:1rem}
+.hz-mark{margin-left:auto}
+.hz-tbar{margin-top:1.2rem}
+.hz-grid{margin-top:1.4rem;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.5rem}
+.hz-s{height:2.6rem;border-radius:.9rem;font-size:1.15rem;font-weight:700;display:grid;place-items:center;color:#fff}
+.hz-s.done{color:#0b3b35}
+.hz-play{flex:none;width:5.6rem;height:5.6rem}
+.hz-rmid{flex:1;min-width:0;display:flex;flex-direction:column;gap:.3rem}
+.hz-rmid .hv-pbar{margin-top:.8rem}
+.hz-rt{font-size:1.9rem;font-weight:700;line-height:1.25;margin-top:.6rem}
+.hz-reps{display:flex;flex-direction:column;gap:.6rem;flex:none}
+.hz-reps .hv-pill{height:3.6rem;padding:0 1.6rem;justify-content:center}
+
+
+.hr-list{left:2.2rem;top:1.8rem;width:62rem;height:59.8rem}
+.hr-queue{left:66.2rem;top:1.8rem;width:43.4rem;height:25rem}
+.hr-pace{left:66.2rem;top:28.8rem;width:43.4rem;height:14.8rem}
+.hr-player{left:66.2rem;top:45.6rem;width:43.4rem;height:16rem;flex-direction:row;gap:1.6rem;padding:1.6rem}
+.hr-rows{margin-top:1.2rem;flex:1;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+.hr-bulk{display:flex;gap:.8rem}
+.hr-bulk .hv-pill{height:3.6rem;padding:0 1.4rem;font-size:1.25rem}
+.hr-none{margin:1.2rem 0;font-size:1.35rem;line-height:1.5;color:var(--mu)}
+.hv-ui.asking{visibility:hidden}
+.hv-ui.asking *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;filter:none!important}
+.c-tile.tx .hv-ayat{overflow:auto;overscroll-behavior:contain;-webkit-mask-image:none;mask-image:none;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+.c-tile.tx .hv-hit{inset:auto 0 0 auto;width:7.4rem;height:7.4rem}
+.hv-ayat .fs-h,.hv-ayat .fs-b{text-align:center}
+.hv-foot .hv-pill{flex:none;white-space:nowrap}
+/* reading light: --tx text level, --bk background level, --gl glow behind the ayahs */
+.hv-ayat p,.hz-ayah{color:rgba(255,248,228,var(--tx));text-shadow:0 0 2.4rem rgba(255,214,140,var(--gl));transition:color .3s,text-shadow .3s}
+.hv-mus{filter:brightness(calc(.4 + .6*var(--bk)))}
+.hv-mus::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 45%,rgba(255,214,140,.5),transparent 72%);opacity:var(--gl)}
+.hv button,.hv input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.hv-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.82)}
+.hv-look{left:17.4rem;width:6rem;justify-content:center}
+button.hv-look{background:rgba(56,60,53,.42);border:1px solid rgba(255,255,255,.22)}
+.su-h0{margin-top:0}
+.su-opts.su-bgs{margin-top:1.6rem;gap:1rem;grid-template-columns:repeat(4,minmax(0,1fr))}
+.su-bgs .su-o b{font-size:1.35rem}
+.su-recs{margin-top:1.6rem}
+.su-bgs .su-o{padding:.8rem .8rem 1.4rem;text-align:center}
+.su-th{display:block;width:100%;object-fit:cover;height:9rem;margin-bottom:1rem;border-radius:1.4rem;background:linear-gradient(180deg,#a08a6c,#3a2e23)}
+.su-foot{margin-top:2.4rem;gap:1.2rem}
+.su-foot .hv-pill{flex:none}
+.su-foot a{color:inherit}
+.su-wrap{position:absolute;inset:0;z-index:20;display:grid;grid-template-columns:minmax(0,72rem);justify-content:center;align-items:center;padding:2rem;overflow:auto}
+.su{box-sizing:border-box;padding:3.6rem 4rem;border-radius:3.2rem;background:rgba(40,44,38,.78);display:flex;flex-direction:column}
+.su-h{margin:1.6rem 0 0;font-size:3.2rem;font-weight:700;line-height:1.2}
+.su-p{margin:.8rem 0 0;font-size:1.5rem;line-height:1.5;color:var(--mu)}
+.su-body{margin:2.6rem 0;min-height:23rem;display:flex;flex-direction:column;justify-content:center}
+.su-now{display:flex;align-items:center;justify-content:center;gap:2.4rem}
+.su-name{width:28rem;min-width:0;text-align:center}
+.su-name>span{display:block;font-family:'Wird Amiri',serif;font-size:4.8rem;line-height:1.4}
+.su-name b{display:block;font-size:2rem}
+.su-name em{font-style:normal;font-size:1.35rem;color:var(--mu)}
+.su-range{width:100%;height:4.4rem;margin:1.2rem 0 0;accent-color:#7ee8d0;cursor:pointer}
+.su-n{align-self:center;margin-left:auto}
+.su-grid{margin-top:1.4rem;height:22rem;overflow:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;align-content:start;padding:.4rem;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+.su-grid .hv-pill{height:4.4rem;padding:0 1.4rem;font-size:1.3rem}
+.su-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.su-o{min-height:9.6rem;padding:1.6rem 2rem;border-radius:2rem;text-align:left;background:rgba(255,255,255,.1);border:2px solid transparent}
+.su-o b{display:block;font-size:1.8rem}
+.su-o em{display:block;margin-top:.4rem;font-style:normal;font-size:1.3rem;line-height:1.4;color:var(--mu)}
+.su-o.on{border-color:#7ee8d0;background:rgba(126,232,208,.18)}
+.su-nav{flex:none}
+.hz-fsr{display:flex;align-items:center;gap:1.2rem}
+.hz-reps{display:grid!important;grid-template-columns:repeat(2,5.4rem)}
+.hz-reps .hv-pill{padding:0}
+.fs{position:absolute;inset:0;z-index:15;display:flex;flex-direction:column;background:#0a1512}
+.fs-top,.fs-bot,.fs-opt{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1.6rem;padding:2rem 3.2rem}
+.fs-top>:last-child,.fs-ob{justify-self:end}
+.fs-w b{display:block;font-size:1.9rem}
+.fs-w em,.fs-sum{font-style:normal;font-size:1.35rem;color:var(--mu)}
+.hz-seg.fs-v{margin:0;grid-template-columns:repeat(3,auto)}
+.fs-v .hv-pill{padding:0 2rem;white-space:nowrap}
+.fs-play{display:flex;align-items:center;gap:1.6rem}
+.fs-sk{display:flex;gap:.8rem}
+.hv-pill.sk{padding:0 1.4rem;flex:none}
+.fs-body{position:relative;z-index:1;flex:1;min-height:0;overflow:auto;display:flex;padding:1rem 3.2rem;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+.fs-t{margin:auto;width:100%;max-width:92rem;text-align:center;font-family:'Wird Quran','Wird Amiri',serif;font-size:3.4rem;line-height:2.15;color:rgba(255,248,228,var(--tx))}
+.fs-t.v-ayah{font-size:4.8rem}.fs-t.v-full{font-size:2.9rem;line-height:2.05}
+.fs-a{cursor:pointer;border-radius:.8rem;transition:color .3s,background .3s;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.fs-t:not(.v-ayah) .fs-a.cur{color:#fff6d8;background:rgba(255,214,140,.14);text-shadow:0 0 2.4rem rgba(255,214,140,var(--gl))}
+.fs-t:not(.v-ayah) .fs-a.end{border-bottom:2px solid #7ee8d0}
+.fs-t.picking .fs-a:hover{background:rgba(126,232,208,.2)}
+.fs-ob{display:flex;gap:.8rem}
+.tj{color:color-mix(in srgb,var(--tj) calc(var(--tx)*100%),transparent)}
+.now{border-radius:.7rem;background:rgba(255,214,140,.34);box-shadow:0 0 0 .3rem rgba(255,214,140,.34)}
+.fs-leg{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.8rem;padding:0 3.2rem .6rem;font-size:1.3rem;color:var(--mu)}
+.fs-leg span{display:inline-flex;align-items:center;gap:.6rem;white-space:nowrap}
+.hv-pill.sp{white-space:nowrap;min-width:6.4rem;justify-content:center;padding:0 1rem;flex:none}
+.hz-sp{display:flex;align-items:center;gap:1rem}
+.su-own{margin-top:1.4rem;display:flex;align-items:center;gap:1.2rem}
+.su-own>div{flex:1;min-width:0;font-size:1.5rem}
+.su-own .su-p{margin-top:.3rem;font-size:1.35rem}
+.su-own label{position:relative;cursor:pointer;flex:none}
+.su-own label:focus-within{outline:2px solid #e3fbb0;outline-offset:3px}
+.fs-w1.mk{border-bottom:.3rem solid var(--mk);background:color-mix(in srgb,var(--mk) 20%,transparent)}
+.teach{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.teach .fs-w1{cursor:pointer;border-radius:.5rem}
+.teach .fs-w1:hover{background:rgba(255,255,255,.12)}
+.fs-w1.sel .tj{color:inherit}
+.teach .fs-w1.sel{background:#fff6d8!important;color:#1b1d19;text-shadow:none}
+.fs-tc{position:relative;z-index:1;margin:0 3.2rem;padding:1.6rem 2rem;border-radius:2rem;background:rgba(255,255,255,.09);max-height:40%;overflow:auto}
+.tc-h{font-size:1.7rem}
+.tc-ar{font-family:'Wird Quran','Wird Amiri',serif;font-size:2.4rem;line-height:1.7}
+.tc-c{width:1.2rem;height:1.2rem;border-radius:50%;flex:none;display:inline-block}
+.fs-tc .hv-pill{gap:.8rem}
+.tc-n{margin-top:1rem;display:flex;gap:.8rem}
+.tc-n input{flex:1;min-width:0;height:4.4rem;box-sizing:border-box;padding:0 1.6rem;border-radius:99px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.25);color:#fff;font:inherit;font-size:max(16px,1.5rem)}
+.tc-n input::placeholder{color:rgba(255,255,255,.7)}
+.tc-r{display:flex;align-items:center;gap:1rem;min-height:4.8rem;border-top:1px solid rgba(255,255,255,.1);margin-top:.6rem;font-size:1.4rem}
+.tc-r em{flex:1;min-width:0;font-style:normal;color:var(--mu)}
+.fs-h,.fs-b{display:block;font-family:'Wird Amiri',serif}
+.fs-h{margin:1.2rem auto .4rem;padding:.2rem 2rem;max-width:44rem;border:1px solid rgba(214,190,130,.45);border-radius:99px;font-size:2.4rem;line-height:1.9}
+.fs-b{font-size:2.6rem}
+.fs-opt{grid-template-columns:auto 1fr;gap:3.2rem;padding-bottom:0}
+.fs-chips{margin-top:.8rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.fs-chips .hv-pill{height:4rem;padding:0 1.6rem;font-size:1.35rem}
+.hr-ar{font-family:'Wird Amiri',serif;font-size:2rem}
+.hr-row{display:grid;grid-template-columns:minmax(0,1fr) auto 11rem;align-items:center;gap:1.6rem;min-height:5.2rem;padding-right:.8rem;border-top:1px solid rgba(255,255,255,.08)}
+.hr-name b{display:block;font-size:1.45rem;font-weight:700;line-height:1.2;white-space:nowrap}
+.hr-name em{display:block;font-style:normal;font-size:1.15rem;color:var(--mu)}
+.hr-row .hv-pill{height:3.2rem;padding:0 1.4rem;font-size:1.25rem;justify-content:center}
+.hr-q{margin:1.2rem 0;flex:1;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent;display:flex;flex-direction:column;gap:.8rem}
+.hr-qi{height:4.4rem;flex:none;gap:1rem;border-radius:1.4rem;background:rgba(255,255,255,.08);display:flex;align-items:center;padding:0 .6rem}
+.hr-qi>span,.hr-qi .hv-pill{flex:none}
+.hr-qi b{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:1.5rem}
+.hr-qp{width:3.2rem;height:3.2rem;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);font-size:1.3rem}
+.hr-qi .hv-pill{height:3.2rem;padding:0 1.4rem;font-size:1.25rem}
+.hr-qi>span{font-family:'Wird Amiri',serif;font-size:2.2rem}
+.hr-queue .hv-bar{margin-top:auto}
+.hr-cov{width:12.8rem;height:12.8rem}
+.hr-cov .hv-cv{font-size:3.2rem}
+.hr-player .hv-ctl{margin-top:.8rem;gap:1.2rem}
+.hr-player .hz-rt{margin-top:.3rem}
+.hz-ayah.l2{font-size:3rem}.hz-ayah.l3{font-size:2.5rem;line-height:2.1}.hz-ayah.l4{font-size:2.1rem;line-height:2.1;text-align:justify}
+.hz-sw{display:flex;align-items:center;gap:.6rem}
+.hz-pick{height:3.8rem;padding:0 1.2rem 0 1.6rem;border-radius:99px;background:rgba(255,255,255,.14);display:flex;align-items:center;gap:1rem;font-size:1.45rem;white-space:nowrap}
+.hz-par{font-family:'Wird Amiri',serif;font-size:2rem;line-height:1}
+.hz-slide{display:flex;align-items:center;gap:1.2rem}
+.hz-sbar{position:relative;flex:1;height:.6rem;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+.hz-sbar i{display:block;height:100%;background:var(--grad);border-radius:99px}
+.hz-sin{position:absolute;opacity:0;width:1px;height:1px}
+.hz-slide{position:relative}
+.hz-slide .hz-sin{position:absolute;left:0;right:12rem;top:-1.2rem;width:auto;height:3rem;opacity:0;cursor:pointer}
+.hz-slide:has(.hz-sin:focus-visible) .hz-sbar{outline:2px solid #e3fbb0;outline-offset:4px}
+.hz-sl{width:11rem;flex:none;text-align:right;font-size:1.25rem;color:var(--mu)}
+.hz-list{position:absolute;z-index:8;left:2.4rem;top:6.6rem;width:36rem;max-height:32rem;overflow:auto;border-radius:2rem;background:rgba(18,30,26,.96);border:1px solid rgba(255,255,255,.18);box-shadow:0 2rem 5rem rgba(0,0,0,.45);padding:.8rem}
+.hz-lhead{position:sticky;top:-.8rem;z-index:1;display:flex;align-items:center;justify-content:space-between;padding:.6rem .6rem .8rem 1rem;background:rgba(18,30,26,.98)}
+.hz-li{width:100%;min-height:4.6rem;padding:.4rem 1rem;border-radius:1.2rem;display:flex;align-items:center;gap:1.2rem;text-align:left}
+.hz-li:hover{background:rgba(255,255,255,.08)}
+.hz-li.cur{background:rgba(126,232,208,.18)}
+.hz-ln{width:3rem;height:3rem;flex:none;border-radius:50%;display:grid;place-items:center;font-size:1.15rem;font-weight:700;background:rgba(255,255,255,.12)}
+.hz-li.done .hz-ln{background:var(--m2);color:#0b3b35}
+.hz-lt{flex:1;min-width:0}
+.hz-lt b{display:block;font-size:1.4rem}
+.hz-lt em{display:block;font-style:normal;font-size:1.15rem;color:var(--mu)}
+.hz-lar{font-family:'Wird Amiri',serif;font-size:1.9rem}
+.hz-seg{margin-top:1.2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem;padding:.4rem;border-radius:99px;background:rgba(255,255,255,.08)}
+.hz-seg .hv-pill{height:3.8rem;justify-content:center;background:none;padding:0 1rem;font-size:1.3rem}
+.hz-seg .hv-pill.on{background:#fff;color:#1b1d19}
+.hz-upk{margin-top:1.4rem}
+.hz-up{margin-top:.8rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.hz-u{min-height:3.6rem;padding:.4rem 1.2rem;border-radius:1.2rem;background:rgba(255,255,255,.08);text-align:left;display:flex;align-items:baseline;justify-content:space-between;gap:.6rem}
+.hz-u b{font-size:1.3rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hz-u em{font-style:normal;font-size:1.15rem;color:var(--mu);white-space:nowrap}
+@media (prefers-reduced-motion: reduce){
+.hv-room,.hv-orn,.hv-tabs,.hv-win,.rise,.dipA,.dipB,.pop,.curA,.curB,.rollA,.rollB,.spinA,.spinB,.ripA,.ripB,.wA,.wB,.ptA,.ptB,.hv-mote,.hv-winl,.hv-leaves,.hv-curt,.hv-plant,.hv-pat,.hv-dot,.hv-spin,.hv-eq i,.hv-bsun.drag svg{animation:none!important}
+.hv-ind,.c-tile,.hv-toast,.hv-sw i,.hv-bar i,.hv-pbar i{transition:none!important}
+}
+@media (max-width:900px){
+@media (max-width:480px){.hv-tab svg{display:none}.hv-tab{padding:0 1.4rem;font-size:1.4rem}.hv-streak{gap:.6rem;padding:0 1rem 0 .6rem;font-size:1.15rem}.hz-rmid{flex:1 1 60%;min-width:0}.hz-reps{width:100%}.hz-reps .hv-pill{flex:1}.hv-cv{font-size:3rem}.hv-ptl{font-size:1.9rem}.hv-pr{min-width:0}}
+html{font-size:10px;-webkit-text-size-adjust:100%}
+body{overflow:auto}
+.hv{height:auto;min-height:100vh;min-height:100dvh;overflow:visible;perspective:none;box-sizing:border-box;padding:calc(1.6rem + env(safe-area-inset-top)) calc(1.4rem + env(safe-area-inset-right)) calc(9rem + env(safe-area-inset-bottom)) calc(1.4rem + env(safe-area-inset-left))}
+.hv-bn{display:none}
+.hv-brand{padding-right:.8rem}
+.hv-look{order:1;margin-right:auto}
+.hv-streak{order:2}
+.hv-ui{gap:.8rem!important}
+.hv-room{position:fixed}
+.hv-ui{position:relative;inset:auto;perspective:none;transform:none!important;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem}
+.hv-orn{position:relative;top:auto;left:auto;right:auto}
+.hv-tabsw{position:relative;top:auto;left:auto;transform:none;order:3;width:100%}
+.hv-tabs{max-width:100%;width:max-content;overflow-x:auto;scrollbar-width:none}
+.hv-tabs::-webkit-scrollbar{display:none}
+.hv-win{position:relative;left:auto;top:auto;order:4;width:100%;height:auto;box-sizing:border-box;padding:1.4rem;border-radius:3rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.hv-card{position:relative;left:auto;top:auto;width:auto}
+.c-tile{grid-column:1/-1;width:auto;height:auto;aspect-ratio:16/9;order:1}
+.c-tile.tx{width:auto;height:52rem;aspect-ratio:auto}
+.c-dial{grid-column:1/-1;order:2}
+.c-bright,.c-back{order:4;height:6rem}
+.c-sess{order:5;height:auto;min-height:22rem;padding:1.6rem}
+.c-player{grid-column:1/-1;order:7;height:auto}
+.hv-ci{width:3.8rem;height:3.8rem}
+.hv-ayat{top:5rem;bottom:5.4rem;left:2.4rem;right:2.4rem;font-size:2rem}
+.hv-toast{position:fixed;bottom:calc(1.6rem + env(safe-area-inset-bottom));max-width:calc(100vw - 3rem);white-space:normal;height:auto;min-height:5rem;padding-top:.8rem;padding-bottom:.8rem}
+}
+@media (max-width:480px){.c-sess,.c-bright,.c-back{grid-column:1/-1}.c-sess{min-height:0;gap:1.2rem}.hv-cov{width:7.6rem;height:7.6rem}.c-player{gap:1.4rem}.c-player .hv-ctl{flex-wrap:wrap;gap:.6rem}.c-player .hv-pill.sp{min-width:4.4rem;padding:0 .6rem}.hv-cov .hv-cv{font-size:1.9rem;white-space:nowrap}.hr-ar{display:none}.hr-row{grid-template-columns:minmax(0,1fr) auto}.hv-dt{font-size:2.2rem}}
+@media (max-width:900px){
+.hz-main,.hz-prog,.hz-pace,.hz-rep,.hz-today,.hr-list,.hr-queue,.hr-pace,.hr-player{grid-column:1/-1;height:auto}
+.hz-main{min-height:46rem}
+.hz-rep,.hr-player{flex-wrap:wrap}
+.hz-reps{flex-direction:row}
+.hz-ctl,.hz-top{flex-wrap:wrap}
+.hz-list{left:1rem;right:1rem;width:auto}
+.hr-rows{max-height:52vh}
+.su-wrap{position:fixed}
+.su{padding:2.4rem 2rem}
+.su-h{font-size:2.6rem}
+.su-opts{grid-template-columns:1fr}
+.su-o{min-height:0}
+.su-grid{height:38vh;grid-template-columns:repeat(2,minmax(0,1fr))}
+.su-name{width:auto;flex:1}
+.hr-q{max-height:30vh}
+.hz-reps{grid-template-columns:repeat(4,1fr)!important}
+.fs{position:fixed}
+.fs-top{grid-template-columns:1fr auto;gap:1rem;padding:calc(1.2rem + env(safe-area-inset-top)) 1.6rem .8rem}
+.fs-top .fs-v{grid-row:2;grid-column:1/-1}
+.hz-seg.fs-v{grid-template-columns:repeat(3,1fr)}
+.fs-v .hv-pill{padding:0}
+.fs-body{padding:.6rem 1.6rem}
+.fs-t{font-size:2.6rem}.fs-t.v-ayah{font-size:3.4rem}.fs-t.v-full{font-size:2.3rem}
+.fs-bot{grid-template-columns:auto 1fr;gap:1rem;padding:1rem 1.6rem calc(1.2rem + env(safe-area-inset-bottom))}
+.fs-sum,.fs-ob{grid-column:1/-1;justify-self:center;text-align:center}
+.fs-play{grid-column:1/-1;justify-self:center;flex-wrap:wrap;justify-content:center;gap:1rem 1.6rem}
+.fs-sk{flex:1 1 100%;justify-content:center}
+.fs-tc{margin:0 1rem;padding:1.2rem 1.4rem;max-height:46%}
+.tc-r{flex-wrap:wrap}
+.fs-opt{grid-template-columns:1fr;gap:1.2rem;padding:1rem 1.6rem 0}
+/* Apple asks for 44pt touch targets */
+.hv button:not(.hz-d):not(.hv-hit):not(.hv-sw){min-height:4.4rem;min-width:4.4rem}
+.hr-qi{height:5.4rem}
+.su-wrap{padding:calc(1.4rem + env(safe-area-inset-top)) 1.4rem calc(1.4rem + env(safe-area-inset-bottom))}
+.su-th{height:7rem;margin-bottom:.6rem}
+.su-bgs .su-o b{font-size:1.4rem}
+.su-opts.su-bgs{gap:.8rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.su-bgs .su-o b{font-size:1.25rem}
+.su-own{flex-wrap:wrap}.su-own>div{flex:1 1 100%}
+.su-wrap{align-items:start}
+.fs-leg{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:.4rem 1.6rem;scrollbar-width:none}
+.fs-ob{display:grid;grid-template-columns:auto 1fr 1fr;width:100%}.fs-ob .hv-pill{padding:0 .6rem;font-size:1.3rem;justify-content:center;white-space:nowrap}.fs-ob .hv-pill:first-child{padding:0 1.6rem}
+.hv-tab{flex:none}
+.hv-sw::after{content:"";position:absolute;inset:-.7rem}
+.hz-d{width:3.2rem;height:3.2rem;font-size:1.3rem}
+.hz-u{align-items:center}
+}
+/* short phone: while a mistake is being named, the player makes room for the text */
+@media (max-width:480px) and (max-height:760px){.fs:has(.tc-n) .fs-leg,.fs:has(.tc-n) .fs-sum,.fs:has(.tc-n) .fs-play{display:none}}
+/* phone on its side: one row above and below the text, panels float over it */
+@media (max-height:500px) and (max-width:950px){
+.fs-top{grid-template-columns:1fr auto auto;padding:.6rem 1.6rem}
+.fs-top .fs-v{grid-row:auto;grid-column:auto}
+.fs-bot{grid-template-columns:1fr auto auto;padding:.6rem 1.6rem}
+.fs-sum,.fs-play,.fs-ob{grid-column:auto;justify-self:auto}
+.fs-sum{display:none}.fs-bot{grid-template-columns:1fr auto}.fs-play{flex-wrap:nowrap;gap:.8rem;justify-self:start}.fs-sk{flex:none}.hv-pill.sk{padding:0 1.2rem;font-size:1.3rem}
+.fs-ob{display:flex;width:auto;gap:.6rem}.fs-ob .hv-pill,.fs-v .hv-pill{padding:0 1.4rem}
+.fs-opt,.fs-tc{position:absolute;left:1.6rem;right:1.6rem;bottom:6.4rem;z-index:2;max-height:58%;overflow:auto;margin:0;padding:1.2rem 1.6rem;border-radius:2rem;background:#22302b}
+.fs-tc{left:auto;top:6.4rem;width:min(34rem,44vw);max-height:none;box-sizing:border-box}.fs:has(.fs-tc) .fs-body{padding-right:calc(min(34rem,44vw) + 3rem)}.fs:has(.fs-tc) .fs-leg{padding-right:calc(min(34rem,44vw) + 3rem)}
+}
+@media (prefers-reduced-motion: reduce){.hv-win.wsw,.hv-win.wout{animation:none!important}.hz-ayah{transition:none!important}}
+</style>
+</helmet>
+<div class="hv" onPointerMove="{{onMove}}" onPointerLeave="{{onLeave}}">
+
+<div class="hv-room" aria-hidden="true">
+<sc-if value="{{lk.photo}}" hint-placeholder-val="{{ false }}"><img class="hv-photo" src="{{lk.src}}" alt="" style="object-position: {{lk.pos}}"></sc-if>
+<div class="hv-r hv-sun" style="opacity: {{sunOp}}"></div>
+<div class="hv-r hv-vig"></div>
+<div class="hv-r hv-dim" style="opacity: {{dimOp}}"></div>
+</div>
+
+<div class="{{uiCls}}" style="--tx: {{txV}}; --bk: {{bkV}}; --gl: {{glV}}">
+<div class="hv-orn hv-glass hv-brand"><span class="hv-mk"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"></path><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"></path></svg></span><span class="hv-bn">Wird</span></div>
+<button class="hv-orn hv-glass hv-look" aria-label="Background and reciter" onClick="{{lk.show}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"></path><circle cx="16" cy="7" r="3"></circle><circle cx="8" cy="17" r="3"></circle></svg></button>
+
+<div class="hv-tabsw">
+<div class="hv-tabs hv-glass" role="tablist" aria-label="Your goals">
+<span class="hv-ind" style="left: {{indL}}; width: {{indW}}" aria-hidden="true"></span>
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="4">
+<button class="{{t.cls}}" role="tab" aria-selected="{{t.sel}}" onClick="{{t.pick}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="{{t.d1}}"></path><path d="{{t.d2}}"></path></svg>{{t.label}}</button>
+</sc-for>
+<button class="hv-plus" aria-label="Add a goal" onClick="{{addGoal}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+</div>
+</div>
+
+<div class="hv-orn hv-glass hv-streak"><span class="hv-mk"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></span><span><b class="{{ptCls}}">{{streak}}</b>-day streak</span><span class="hv-sep"></span><span><b class="{{ptCls}}">{{points}}</b> points</span></div>
+
+
+<sc-if value="{{w0}}" hint-placeholder-val="{{ true }}">
+<main class="{{winCls}}" aria-label="Khatm">
+
+<section class="hv-card c-tile rise {{txCls}}" style="animation-delay: {{dl0}}" aria-label="Now reading">
+<div class="hv-mus"><div class="hv-pat"></div></div>
+<div class="hv-frame"></div>
+<div class="hv-ayat" lang="ar" dir="rtl"><p><sc-for list="{{hud}}" as="y" hint-placeholder-count="1"><sc-if value="{{y.head}}" hint-placeholder-val="{{ false }}"><span class="fs-h">{{y.title}}</span></sc-if><sc-if value="{{y.bas}}" hint-placeholder-val="{{ false }}"><span class="fs-b">{{y.basT}}</span></sc-if><span>{{y.text}}</span></sc-for></p></div>
+<div class="hv-tg"></div>
+<div class="hv-live hv-glass"><span class="hv-dot"></span>Now reading</div>
+<div class="hv-rec">TODAY · {{clock}}</div>
+<div class="hv-cap"><b>{{hudName}}</b><em>{{hudMeta}}</em></div>
+<span class="hv-exp"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="{{expD}}"></path></svg></span>
+<button class="hv-hit" aria-label="{{tileAria}}" aria-expanded="{{tileExp}}" onClick="{{toggleTile}}"></button>
+</section>
+
+<section class="hv-card c-dial rise" style="animation-delay: {{dl1}}" aria-label="Pace">
+<div class="hv-dh">
+<div>
+<h2 class="hv-dt">Daily pace<span>&#160;·&#160;{{k.val}} {{k.unit}}</span></h2>
+<div class="hv-chip"><i style="background: {{k.st.c}}; box-shadow: 0 0 .9rem {{k.st.c}}"></i>{{k.st.l}}</div>
+</div>
+<button class="hv-gear" aria-label="Goal settings" onClick="{{gear}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 12a3 3 0 1 1-6 0a3 3 0 0 1 6 0z"></path><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"></path></svg></button>
+</div>
+<div class="{{ringCls}}">
+<svg viewBox="0 0 260 260" role="img" aria-label="{{dialAria}}" onPointerDown="{{dDown}}" onPointerMove="{{dMove}}" onPointerUp="{{dUp}}" onPointerCancel="{{dUp}}">
+<defs>
+<linearGradient id="hvArc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3cc4b4"></stop><stop offset=".5" stop-color="#8ef0d6"></stop><stop offset="1" stop-color="#e3fbb0"></stop></linearGradient>
+<filter id="hvGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"></feGaussianBlur></filter>
+</defs>
+<path d="M56.46 203.54A104 104 0 1 1 203.54 203.54" fill="none" stroke="rgba(40,42,38,.45)" stroke-width="22" stroke-linecap="round"></path>
+<path d="{{tickDim}}" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="2" stroke-linecap="round"></path>
+<path d="{{tickLit}}" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"></path>
+<path d="M56.46 203.54A104 104 0 1 1 203.54 203.54" pathLength="100" stroke-dasharray="{{dash}}" fill="none" stroke="url(#hvArc)" stroke-width="22" stroke-linecap="round" filter="url(#hvGlow)" opacity=".6"></path>
+<path d="M56.46 203.54A104 104 0 1 1 203.54 203.54" pathLength="100" stroke-dasharray="{{dash}}" fill="none" stroke="url(#hvArc)" stroke-width="22" stroke-linecap="round"></path>
+<circle cx="{{knobX}}" cy="{{knobY}}" r="12.5" fill="#ffffff" stroke="rgba(0,0,0,.12)" stroke-width="1"></circle>
+</svg>
+<button class="{{pwCls}}" aria-pressed="{{pwOn}}" aria-label="Track this goal" onClick="{{togglePw}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.4 6.6a9 9 0 1 1-12.8 0"></path><path d="M12 2v10"></path></svg></button>
+<input class="hv-sr" type="range" min="1" max="20" step="1" value="{{k.val}}" aria-label="Daily pace in pages" onChange="{{dKey}}">
+</div>
+<div class="hv-big">{{k.val}}<small>{{k.unit}} a day</small></div>
+<div class="hv-fin">{{k.finish}}</div>
+</section>
+
+<section class="hv-card c-sess rise" style="animation-delay: {{dl3}}" aria-label="Today’s reading">
+<div class="hv-row"><span class="hv-ci lt"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"></path><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"></path></svg></span><span class="hv-stat">{{s0.stat}}</span></div>
+<div class="hv-bar" role="progressbar" aria-label="How far you are in the Quran" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{s0.pct}}"><i style="width: {{s0.w}}"></i></div>
+<div class="hv-foot">
+<div class="hv-ft"><b>Today’s wird</b><em>{{s0.sub}}</em></div>
+<button class="{{s0.cls}}" onClick="{{s0.mark}}">{{s0.label}}</button>
+</div>
+</section>
+
+<section class="hv-card c-bright rise" style="animation-delay: {{dl5}}">
+<div class="hv-fill" style="width: {{fillW}}"></div>
+<span class="hv-bn2" style="color: {{bnC}}">Text</span>
+<span class="hv-bv">{{bright}}%</span>
+<input class="hv-bin" type="range" min="0" max="100" step="1" value="{{bright}}" aria-label="Text brightness" onChange="{{setBright}}">
+</section>
+<section class="hv-card c-back rise" style="animation-delay: {{dl5}}">
+<div class="hv-fill" style="width: {{fillB}}"></div>
+<span class="hv-bn2" style="color: {{bkN}}">Background</span>
+<span class="hv-bv">{{back}}%</span>
+<input class="hv-bin" type="range" min="0" max="100" step="1" value="{{back}}" aria-label="Background brightness" onChange="{{setBack}}">
+</section>
+
+<section class="hv-card c-player rise" style="animation-delay: {{dl6}}" aria-label="Recitation">
+<div class="hv-cov">
+<div class="hv-cv" lang="ar" style="background: {{kp.prev.bg}}">{{kp.prev.ar}}</div>
+<div class="{{kp.covCls}}" lang="ar" style="background: {{kp.cur.bg}}">{{kp.cur.ar}}</div>
+</div>
+<div class="hv-pr">
+<div class="hv-ptop">
+<span class="hv-np"><span class="hv-nb"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h1M7 8v8M11 5v14M15 8v8M19 10v4"></path></svg></span>Now reciting<span class="{{kp.eq}}"><i></i><i></i><i></i></span></span>
+<span class="hv-time">{{kp.time}}</span>
+</div>
+<div class="hv-ptl"><span class="hv-rl"><span class="{{kp.roll}}"><span>{{kp.prev.title}}</span><span>{{kp.cur.title}}</span></span></span></div>
+<div class="hv-by"><span class="hv-rl"><span class="{{kp.roll}}" style="animation-delay: 60ms"><span>{{kp.prev.by}}</span><span>{{kp.cur.by}}</span></span></span></div>
+<div class="hv-pbar"><i style="width: {{kp.pct}}"></i><input class="hv-pin" type="range" min="0" max="1000" step="1" value="{{kp.pos}}" aria-label="Recitation position" onChange="{{kp.seek}}"></div>
+<div class="hv-ctl">
+<button class="hv-pc" aria-label="Previous" onClick="{{kp.prevTr}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 20L9 12l10-8v16z"></path><path d="M5 19V5"></path></svg></button>
+<button class="hv-pp" aria-label="{{kp.label}}" onClick="{{kp.toggle}}"><sc-if value="{{kp.playing}}" hint-placeholder-val="{{ false }}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M7 5h3v14H7zM14 5h3v14h-3z"></path></svg></sc-if><sc-if value="{{kp.paused}}" hint-placeholder-val="{{ true }}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M8 5v14l11-7z"></path></svg></sc-if></button>
+<button class="hv-pc" aria-label="Next" onClick="{{kp.nextTr}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l10 8-10 8V4z"></path><path d="M19 5v14"></path></svg></button>
+<button class="{{sp.cls}}" aria-label="{{sp.aria}}" onClick="{{sp.cyc}}">{{sp.label}}</button>
+</div>
+</div>
+</section>
+</main>
+</sc-if>
+
+<sc-if value="{{w1}}" hint-placeholder-val="{{ false }}">
+<main class="{{winCls}}" aria-label="Hifz">
+<section class="hv-card hz-main rise" style="animation-delay: {{dl0}}" aria-label="Memorize">
+<div class="hv-mus"><div class="hv-pat"></div></div>
+<div class="hv-frame"></div>
+<div class="hz-in">
+<div class="hz-top">
+<div class="hz-sw">
+<button class="hv-pc" aria-label="Previous surah in your plan" onClick="{{hz.prevSurah}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<button class="hz-pick" aria-expanded="{{hz.listOpen}}" onClick="{{hz.toggleList}}"><span class="hz-par" lang="ar">{{hz.ar}}</span><b>{{hz.name}}</b><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+<button class="hv-pc" aria-label="Next surah in your plan" onClick="{{hz.nextSurah}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></button>
+</div>
+<span class="hz-fsr"><span class="hv-kick">Ayah {{hz.ayah}} of {{hz.count}}</span><button class="hv-pc" aria-label="Read full screen" onClick="{{rd.show}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></svg></button></span>
+</div>
+<div class="hz-stage">
+<p class="{{hz.textCls}}" lang="ar" dir="rtl"><sc-for list="{{hz.words}}" as="w" hint-placeholder-count="6"><span class="{{w.hc}}"><sc-for list="{{w.segs}}" as="z" hint-placeholder-count="1"><span class="{{z.cls}}" style="--tj: {{z.c}}">{{z.t}}</span></sc-for></span></sc-for></p>
+<sc-if value="{{hz.hidden}}" hint-placeholder-val="{{ false }}"><span class="hz-cover">Recite it from memory, then show the text</span></sc-if>
+</div>
+<sc-if value="{{hz.useDots}}" hint-placeholder-val="{{ true }}">
+<div class="hz-dots" role="group" aria-label="Ayahs">
+<sc-for list="{{hz.dots}}" as="d" hint-placeholder-count="22"><button class="{{d.cls}}" aria-label="{{d.aria}}" aria-current="{{d.cur}}" onClick="{{d.pick}}">{{d.n}}</button></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{hz.useSlider}}" hint-placeholder-val="{{ false }}">
+<div class="hz-slide"><div class="hz-sbar"><i style="width: {{hz.surahW}}"></i></div><input class="hz-sin" type="range" min="1" max="{{hz.count}}" step="1" value="{{hz.ayah}}" aria-label="Ayah" onChange="{{hz.seekAyah}}"><span class="hz-sl">{{hz.surahMemo}}</span></div>
+</sc-if>
+<div class="hz-ctl">
+<button class="{{hz.hideCls}}" aria-pressed="{{hz.hiddenS}}" onClick="{{hz.toggleHide}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><path d="M15 12a3 3 0 1 1-6 0a3 3 0 0 1 6 0z"></path></svg>{{hz.hideLabel}}</button>
+<button class="hv-pc" aria-label="Previous ayah" onClick="{{hz.prev}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<button class="hv-pill sk" onClick="{{sk.word}}">Next word</button><button class="hv-pill sk" onClick="{{sk.ayah}}">Next ayah</button>
+<button class="hv-pill mint hz-mark" onClick="{{hz.mark}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>{{hz.markLabel}}</button>
+</div>
+</div>
+<sc-if value="{{hz.listOpenB}}" hint-placeholder-val="{{ false }}">
+<div class="hz-list" role="group" aria-label="Surahs in your plan order">
+<div class="hz-lhead"><span class="hv-kick">{{hz.orderTxt}}</span><button class="hv-pc" aria-label="Close the surah list" onClick="{{hz.toggleList}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<sc-for list="{{hz.list}}" as="o" hint-placeholder-count="12"><button class="{{o.cls}}" aria-current="{{o.cur}}" onClick="{{o.pick}}"><span class="hz-ln">{{o.n}}</span><span class="hz-lt"><b>{{o.name}}</b><em>{{o.meta}}</em></span><span class="hz-lar" lang="ar">{{o.ar}}</span></button></sc-for>
+</div>
+</sc-if>
+</section>
+
+<section class="hv-card hz-prog rise" style="animation-delay: {{dl1}}" aria-label="Hifz plan">
+<div class="hv-hrow"><div><h2 class="hv-h3">Hifz plan</h2><div class="hv-sub">{{hz.memo}} of 6,236 ayahs memorized</div></div><span class="hv-bignum">{{hz.pctTxt}}</span></div>
+<div class="hz-seg" role="group" aria-label="Memorization order">
+<button class="{{hz.fwdCls}}" aria-pressed="{{hz.fwdOn}}" onClick="{{hz.setFwd}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg>From Al-Baqarah</button>
+<button class="{{hz.revCls}}" aria-pressed="{{hz.revOn}}" onClick="{{hz.setRev}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>From An-Nas</button>
+</div>
+<div class="hv-bar hz-tbar"><i style="width: {{hz.pctW}}"></i></div>
+<span class="hv-kick hz-upk">Up next</span>
+<div class="hz-up">
+<sc-for list="{{hz.upNext}}" as="u" hint-placeholder-count="4"><button class="hz-u" onClick="{{u.pick}}"><b>{{u.name}}</b><em>{{u.meta}}</em></button></sc-for>
+</div>
+</section>
+
+<section class="hv-card hz-pace rise" style="animation-delay: {{dl2}}" aria-label="Hifz pace">
+<div class="hv-hrow"><h2 class="hv-h3">New ayahs</h2><div class="hv-chip"><i style="background: {{hzP.st.c}}; box-shadow: 0 0 .9rem {{hzP.st.c}}"></i>{{hzP.st.l}}</div></div>
+<div class="hv-step">
+<button class="hv-stb" aria-label="Fewer ayahs a day" onClick="{{hzP.dec}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path></svg></button>
+<span class="hv-stv" aria-live="polite">{{hzP.val}}<small>{{hzP.unit}} a day</small></span>
+<button class="hv-stb" aria-label="More ayahs a day" onClick="{{hzP.inc}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+</div>
+<div class="hv-sub">{{hzP.finish}}</div>
+</section>
+
+<section class="hv-card hz-rep rise" style="animation-delay: {{dl3}}" aria-label="Repeat player">
+<button class="hv-pp hz-play" aria-label="{{hp.label}}" onClick="{{hp.toggle}}"><sc-if value="{{hp.playing}}" hint-placeholder-val="{{ false }}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M7 5h3v14H7zM14 5h3v14h-3z"></path></svg></sc-if><sc-if value="{{hp.paused}}" hint-placeholder-val="{{ true }}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M8 5v14l11-7z"></path></svg></sc-if></button>
+<div class="hz-rmid">
+<div class="hv-ptop"><span class="hv-np"><span class="hv-nb"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 2l4 4-4 4"></path><path d="M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4 4-4"></path><path d="M21 13v1a4 4 0 0 1-4 4H3"></path></svg></span>Repeat {{hp.repTxt}}<span class="{{hp.eq}}"><i></i><i></i><i></i></span></span><span class="hz-sp"><span class="hv-time">{{hp.time}}</span><button class="{{sp.cls}}" aria-label="{{sp.aria}}" onClick="{{sp.cyc}}">Speed {{sp.label}}</button></span></div>
+<div class="hz-rt">Ayah {{hz.ayah}} · {{hz.name}}</div>
+<div class="hv-by">{{hp.by}} · ayah by ayah</div>
+<div class="hv-pbar"><i style="width: {{hp.pct}}"></i></div>
+</div>
+<div class="hz-reps" role="group" aria-label="Repeat each ayah">
+<sc-for list="{{hp.reps}}" as="r" hint-placeholder-count="3"><button class="{{r.cls}}" aria-pressed="{{r.on}}" onClick="{{r.pick}}">{{r.label}}</button></sc-for>
+</div>
+</section>
+
+<section class="hv-card hz-today rise" style="animation-delay: {{dl4}}" aria-label="Today">
+<div class="hv-hrow"><span class="hv-kick">Today</span></div>
+<div class="hv-stv">{{hzT.done}}<small>of {{hzT.goal}} new ayahs</small></div>
+<div class="hv-bar"><i style="width: {{hzT.w}}"></i></div>
+<div><div class="hv-sub">{{hz.milestone}}</div><div class="hv-sub">{{hzT.sub}}</div></div>
+</section>
+</main>
+</sc-if>
+
+<sc-if value="{{w3}}" hint-placeholder-val="{{ false }}">
+<main class="{{winCls}}" aria-label="Revision">
+<section class="hv-card hr-list rise" style="animation-delay: {{dl0}}" aria-label="Surahs to revise">
+<div class="hv-hrow"><div><h2 class="hv-h3">{{hr.title}}</h2><div class="hv-sub">{{hr.sub}}</div></div><div class="hr-bulk"><sc-for list="{{hr.bulk}}" as="b" hint-placeholder-count="1"><button class="{{b.cls}}" aria-pressed="{{b.on}}" onClick="{{b.toggle}}">{{b.label}}</button></sc-for></div></div>
+<div class="hz-seg" role="group" aria-label="What to edit"><button class="{{hr.goCls}}" aria-pressed="{{hr.goOn}}" onClick="{{hr.setGo}}">What to go over</button><button class="{{hr.haveCls}}" aria-pressed="{{hr.haveOn}}" onClick="{{hr.setHave}}">What I have</button></div>
+<div class="hr-rows">
+<sc-if value="{{hr.none}}" hint-placeholder-val="{{ false }}"><p class="hr-none">Nothing here yet. Open “What I have” and tick the surahs you’ve memorized.</p></sc-if>
+<sc-for list="{{hr.rows}}" as="r" hint-placeholder-count="11">
+<div class="hr-row">
+<div class="hr-name"><b>{{r.name}}</b><em>{{r.meta}}</em></div>
+<span class="hr-ar" lang="ar">{{r.ar}}</span>
+<button class="{{r.btn}}" aria-pressed="{{r.on}}" aria-label="{{r.aria}}" onClick="{{r.toggle}}">{{r.btnTxt}}</button>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="hv-card hr-queue rise" style="animation-delay: {{dl1}}" aria-label="Going over">
+<div class="hv-hrow"><span class="hv-kick">Going over · {{hr.count}}</span></div>
+<div class="hr-q">
+<sc-for list="{{hr.queue}}" as="q" hint-placeholder-count="2"><div class="hr-qi"><button class="hr-qp" aria-label="{{q.playAria}}" onClick="{{q.play}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M8 5l11 7-11 7z"></path></svg></button><b>{{q.name}}</b><span lang="ar">{{q.ar}}</span><button class="hv-pill" aria-label="{{q.doneAria}}" onClick="{{q.done}}">Done</button></div></sc-for>
+<sc-if value="{{hr.qNone}}" hint-placeholder-val="{{ false }}"><p class="hr-none">Nothing marked. Press “Go over” next to a surah.</p></sc-if>
+</div>
+<div class="hv-foot"><div class="hv-ft"><b>Murajaah</b><em>{{s3.sub}}</em></div><button class="hv-pill mint" onClick="{{s3.mark}}">All done</button></div>
+</section>
+
+<section class="hv-card hr-pace rise" style="animation-delay: {{dl2}}" aria-label="Revision pace">
+<div class="hv-hrow"><h2 class="hv-h3">Daily revision</h2><div class="hv-chip"><i style="background: {{hrP.st.c}}; box-shadow: 0 0 .9rem {{hrP.st.c}}"></i>{{hrP.st.l}}</div></div>
+<div class="hv-step">
+<button class="hv-stb" aria-label="Less each day" onClick="{{hrP.dec}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path></svg></button>
+<span class="hv-stv" aria-live="polite">{{hrP.val}}<small>{{hrP.unit}} a day</small></span>
+<button class="hv-stb" aria-label="More each day" onClick="{{hrP.inc}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+</div>
+<div class="hv-sub">{{hr.finish}}</div>
+</section>
+
+<section class="hv-card hr-player rise" style="animation-delay: {{dl3}}" aria-label="Listen, then recite">
+<div class="hv-cov hr-cov"><div class="hv-cv" lang="ar" style="background: {{rv.bg}}">{{rv.ar}}</div></div>
+<div class="hv-pr">
+<span class="hv-kick">Listen, then recite</span>
+<div class="hz-rt">{{rv.title}}</div>
+<div class="hv-by">{{rv.by}}</div>
+<div class="hv-pbar"><i style="width: {{rv.pct}}"></i><input class="hv-pin" type="range" min="0" max="1000" step="1" value="{{rv.pos}}" aria-label="Recitation position" onChange="{{rv.seek}}"></div>
+<div class="hv-ctl"><button class="hv-pp" aria-label="{{rv.label}}" onClick="{{rv.toggle}}"><sc-if value="{{rv.playing}}" hint-placeholder-val="{{ false }}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M7 5h3v14H7zM14 5h3v14h-3z"></path></svg></sc-if><sc-if value="{{rv.paused}}" hint-placeholder-val="{{ true }}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M8 5v14l11-7z"></path></svg></sc-if></button><span class="{{rv.eq}}"><i></i><i></i><i></i></span><span class="hv-time">{{rv.time}}</span><button class="{{sp.cls}}" aria-label="{{sp.aria}}" onClick="{{sp.cyc}}">{{sp.label}}</button></div>
+</div>
+</section>
+</main>
+</sc-if>
+</div>
+
+<sc-if value="{{rd.open}}" hint-placeholder-val="{{ false }}">
+<section class="fs" role="dialog" aria-modal="true" aria-label="Full screen reader" style="--tx: {{txV}}; --bk: {{bkV}}; --gl: {{glV}}">
+<div class="hv-mus"><div class="hv-pat"></div></div>
+<div class="fs-top"><div class="fs-w"><b>{{rd.name}}</b><em>{{rd.where}}</em></div>
+<div class="hz-seg fs-v" role="group" aria-label="How much to show"><sc-for list="{{rd.views}}" as="x" hint-placeholder-count="3"><button class="{{x.cls}}" aria-pressed="{{x.on}}" onClick="{{x.pick}}">{{x.label}}</button></sc-for></div>
+<button class="hv-pc" aria-label="Close full screen" onClick="{{rd.close}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<sc-if value="{{rd.tj}}" hint-placeholder-val="{{ false }}"><div class="fs-leg" role="group" aria-label="Tajweed colours"><sc-for list="{{rd.rules}}" as="x" hint-placeholder-count="6"><span><i class="tc-c" style="background: {{x.c}}"></i>{{x.label}}</span></sc-for></div></sc-if>
+<div class="fs-body"><div class="{{rd.body}}" lang="ar" dir="rtl"><sc-if value="{{rd.wait}}" hint-placeholder-val="{{ false }}">{{rd.waitTxt}}</sc-if><sc-for list="{{rd.ayahs}}" as="y" hint-placeholder-count="5"><sc-if value="{{y.head}}" hint-placeholder-val="{{ false }}"><span class="fs-h">{{y.title}}</span></sc-if><sc-if value="{{y.bas}}" hint-placeholder-val="{{ false }}"><span class="fs-b">{{y.basT}}</span></sc-if><span class="{{y.cls}}" role="{{y.role}}" tabindex="{{y.tab}}" aria-label="{{y.aria}}" aria-current="{{y.cur}}" onClick="{{y.pick}}" onKeyDown="{{y.key}}"><sc-for list="{{y.words}}" as="w" hint-placeholder-count="6"><span class="{{w.cls}}" style="--mk: {{w.c}}" title="{{w.tip}}" role="{{w.role}}" tabindex="{{w.tab}}" aria-pressed="{{w.on}}" onClick="{{w.tap}}" onPointerDown="{{w.drag}}" onPointerEnter="{{w.drag}}" onKeyDown="{{w.key}}"><sc-for list="{{w.segs}}" as="z" hint-placeholder-count="1"><span class="{{z.cls}}" style="--tj: {{z.c}}">{{z.t}}</span></sc-for></span></sc-for></span></sc-for></div></div>
+<sc-if value="{{rd.opt}}" hint-placeholder-val="{{ false }}"><div class="fs-opt"><div><span class="hv-kick">Repeat each ayah</span><div class="fs-chips"><sc-for list="{{hp.reps}}" as="r" hint-placeholder-count="4"><button class="{{r.cls}}" aria-pressed="{{r.on}}" onClick="{{r.pick}}">{{r.label}}</button></sc-for></div></div>
+<div><span class="hv-kick">Stop after</span><div class="fs-chips"><sc-for list="{{rd.stops}}" as="x" hint-placeholder-count="5"><button class="{{x.cls}}" aria-pressed="{{x.on}}" onClick="{{x.pick}}">{{x.label}}</button></sc-for></div></div></div></sc-if>
+<sc-if value="{{tc.open}}" hint-placeholder-val="{{ false }}"><div class="fs-tc" role="region" aria-label="Mark mistakes">
+<div class="hv-hrow"><b class="tc-h">{{tc.hint}}</b><sc-if value="{{tc.has}}" hint-placeholder-val="{{ false }}"><span class="tc-ar" lang="ar" dir="rtl">{{tc.ar}}</span></sc-if></div>
+<sc-if value="{{tc.has}}" hint-placeholder-val="{{ false }}"><div class="fs-chips"><sc-for list="{{tc.types}}" as="x" hint-placeholder-count="8"><button class="hv-pill" onClick="{{x.pick}}"><i class="tc-c" style="background: {{x.c}}"></i>{{x.label}}</button></sc-for></div>
+<div class="tc-n"><input type="text" maxlength="200" value="{{tc.note}}" placeholder="Add a note first (optional)" aria-label="Note about the mistake" onChange="{{tc.setNote}}"><button class="hv-pill" onClick="{{tc.clear}}">Cancel</button></div></sc-if>
+<sc-if value="{{tc.none}}" hint-placeholder-val="{{ false }}"><p class="hv-sub">{{tc.help}}</p></sc-if>
+<div class="tc-l"><sc-for list="{{tc.rows}}" as="x" hint-placeholder-count="2"><div class="tc-r"><i class="tc-c" style="background: {{x.c}}"></i><b>{{x.type}}</b><em>{{x.where}}</em><span class="tc-ar" lang="ar" dir="rtl">{{x.ar}}</span><button class="hv-pill" aria-label="{{x.aria}}" onClick="{{x.drop}}">Remove</button></div></sc-for></div>
+</div></sc-if>
+<div class="fs-bot"><span class="fs-sum" aria-live="polite">{{rd.sum}}</span><div class="fs-play"><button class="hv-pc" aria-label="Previous {{rd.unit}}" onClick="{{rd.prev}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button><button class="hv-pp" aria-label="{{hp.label}}" onClick="{{hp.toggle}}"><sc-if value="{{hp.playing}}" hint-placeholder-val="{{ false }}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M7 5h3v14H7zM14 5h3v14h-3z"></path></svg></sc-if><sc-if value="{{hp.paused}}" hint-placeholder-val="{{ true }}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor"><path d="M8 5l11 7-11 7z"></path></svg></sc-if></button><button class="hv-pc" aria-label="Next {{rd.unit}}" onClick="{{rd.next}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button><button class="{{sp.cls}}" aria-label="{{sp.aria}}" onClick="{{sp.cyc}}">{{sp.label}}</button><div class="fs-sk" role="group" aria-label="Skip"><button class="hv-pill sk" onClick="{{sk.word}}">Next word</button><button class="hv-pill sk" onClick="{{sk.ayah}}">Next ayah</button></div></div><div class="fs-ob"><button class="{{rd.tjCls}}" aria-pressed="{{rd.tjS}}" onClick="{{rd.tjT}}">Tajweed</button><button class="{{tc.cls}}" aria-pressed="{{tc.on}}" onClick="{{tc.toggle}}">Mark mistakes</button><button class="hv-pill" aria-expanded="{{rd.optS}}" onClick="{{rd.optT}}">Repeat and stop</button></div></div>
+</section>
+</sc-if>
+
+<sc-if value="{{lk.open}}" hint-placeholder-val="{{ false }}">
+<div class="su-wrap">
+<section class="su hv-glass" role="dialog" aria-modal="true" aria-label="Background and reciter">
+<h1 class="su-h su-h0">Background</h1>
+<div class="su-opts su-bgs" role="group" aria-label="Background"><sc-for list="{{lk.bgs}}" as="g" hint-placeholder-count="3"><button class="{{g.cls}}" aria-pressed="{{g.on}}" onClick="{{g.pick}}"><sc-if value="{{g.img}}" hint-placeholder-val="{{ false }}"><img class="su-th" src="{{g.img}}" alt="" style="object-position: {{g.pos}}"></sc-if><b>{{g.label}}</b></button></sc-for></div>
+<div class="su-own"><div><b>Use one from Pinterest or your photos</b><p class="su-p">Computer: right-click the picture, choose Copy image, then paste it here. Phone: save the picture, then choose it.</p></div>
+<label class="hv-pill mint"><input class="hv-sr" type="file" accept="image/*" onChange="{{lk.file}}">{{lk.add}}</label><sc-if value="{{lk.own}}" hint-placeholder-val="{{ false }}"><button class="hv-pill" onClick="{{lk.drop}}">Remove mine</button></sc-if></div>
+<h2 class="su-h">Reciter</h2>
+<div class="su-opts su-recs" role="group" aria-label="Reciter"><sc-for list="{{lk.recs}}" as="g" hint-placeholder-count="2"><button class="{{g.cls}}" aria-pressed="{{g.on}}" onClick="{{g.pick}}"><b>{{g.label}}</b><em>{{g.sub}}</em></button></sc-for></div>
+<div class="hv-hrow su-foot"><span class="su-p"><sc-if value="{{lk.credit}}" hint-placeholder-val="{{ false }}"><a href="{{lk.at}}" target="_blank" rel="noopener">{{lk.by}}</a> · </sc-if>Recitations and tajweed: Global Quran · Word timing: quran-align, CC BY 4.0</span><button class="hv-pill mint" onClick="{{lk.close}}">Done</button></div>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{su.open}}" hint-placeholder-val="{{ true }}">
+<div class="su-wrap">
+<section class="su hv-glass" role="dialog" aria-modal="true" aria-label="Set up your Quran plan">
+<div class="hv-hrow"><span class="hv-kick">Question {{su.step}} of 4</span><sc-if value="{{su.canClose}}" hint-placeholder-val="{{ false }}"><button class="hv-pill" onClick="{{su.close}}">Close</button></sc-if></div>
+<h1 class="su-h">{{su.title}}</h1>
+<p class="su-p">{{su.help}}</p>
+<div class="su-body">
+<sc-if value="{{su.s1}}" hint-placeholder-val="{{ true }}">
+<div class="su-now"><button class="hv-stb" aria-label="Previous surah" onClick="{{su.prev}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button><div class="su-name" aria-live="polite"><span lang="ar">{{su.ar}}</span><b>{{su.name}}</b><em>{{su.meta}}</em></div><button class="hv-stb" aria-label="Next surah" onClick="{{su.next}}"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button></div>
+<input class="su-range" type="range" min="1" max="114" step="1" value="{{su.surah}}" aria-label="Surah you are reading" onChange="{{su.slide}}">
+<div class="hv-hrow hv-sub"><span>1 · Al-Fatihah</span><span>114 · An-Nas</span></div>
+</sc-if>
+<sc-if value="{{su.s2}}" hint-placeholder-val="{{ false }}">
+<div class="hr-bulk"><sc-for list="{{su.bulk}}" as="x" hint-placeholder-count="2"><button class="{{x.cls}}" aria-pressed="{{x.on}}" onClick="{{x.toggle}}">{{x.label}}</button></sc-for><span class="hv-sub su-n" aria-live="polite">{{su.haveTxt}}</span></div>
+<div class="su-grid"><sc-for list="{{su.chips}}" as="x" hint-placeholder-count="24"><button class="{{x.cls}}" aria-pressed="{{x.on}}" onClick="{{x.toggle}}">{{x.label}}</button></sc-for></div>
+</sc-if>
+<sc-if value="{{su.s34}}" hint-placeholder-val="{{ false }}">
+<div class="su-opts" role="group" aria-label="{{su.title}}"><sc-for list="{{su.opts}}" as="y" hint-placeholder-count="4"><button class="{{y.cls}}" aria-pressed="{{y.on}}" onClick="{{y.pick}}"><b>{{y.label}}</b><em>{{y.sub}}</em></button></sc-for></div>
+</sc-if>
+</div>
+<div class="hv-hrow"><span class="su-p" aria-live="polite">{{su.preview}}</span><div class="hr-bulk su-nav"><sc-if value="{{su.canBack}}" hint-placeholder-val="{{ false }}"><button class="hv-pill" onClick="{{su.back}}">Back</button></sc-if><button class="hv-pill mint" onClick="{{su.go}}">{{su.goLabel}}</button></div></div>
+</section>
+</div>
+</sc-if>
+
+<div class="{{toastCls}}" role="status" aria-live="polite"><span class="hv-ok"><svg class="hv-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>{{toast}}</div>
+<audio class="hv-audio" preload="auto"></audio>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":810}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    const AR = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]);
+    const mark = (n) => '\u00a0\u06dd' + AR(n);
+    // recitations from Global Quran (audio.globalquran.com), uploaded as assets
+    // Husary: every surah, {surah: [[url, [ayah start times…, end]], …]} in parts of about ten minutes
+    this.HURL = './assets/e77b8ef6f5e5c73b41819da5f84faf85.json';
+    // free photos under the Unsplash License
+    this.PHOTO = {
+      makkah: { label: 'Makkah at sunset', src: './assets/bdd2b22256d3e840f08eeb16d88129ca.jpg', th: './assets/6cb55f65a627139405225ba5065a0a07.jpg', pos: '50% 46%', by: 'Hushaan', at: 'https://unsplash.com/photos/EWtprB5HAL0' },
+      madinah: { label: 'Madinah sky', src: './assets/51dd6c60243cbe853b55dbc0fd315fb3.jpg', th: './assets/1e0744dd0a5ebb5612420ddbaed4ae85.jpg', pos: '50% 60%', by: 'Yasmine Arfaoui', at: 'https://unsplash.com/photos/TBvVY4KNIQk' },
+      night: { label: 'Madinah at night', src: './assets/804f9959c90280131efa242866c6c7b1.jpg', th: './assets/5aa9122329ead8a2109936e94c97acaa.jpg', pos: '58% 60%', by: 'Muhammad Asif', at: 'https://unsplash.com/photos/Kio5Nipt7PQ' },
+      lamps: { label: 'Lanterns', src: './assets/66f83ff83b7094bebded908e46a4eb9e.jpg', th: './assets/a349a9a5a831cbc9121932b3e0fcdfd0.jpg', pos: '25% 50%', by: 'ARTISTIC FRAMES', at: 'https://unsplash.com/photos/yiTUI-1pp9c' },
+      dunes: { label: 'Dunes', src: './assets/5f3bcaf90d4a850cb15130c1c0f5721f.jpg', th: './assets/625c9bfcab2dab0efd12ac0dc1fff3e8.jpg', pos: '50% 50%', by: 'Joe Mania', at: 'https://unsplash.com/photos/tyAAl6r_c2U' },
+      stars: { label: 'Night sky', src: './assets/3f6399bfc8684a10a7de3b6444c58825.jpg', th: './assets/5899c9c1708352f489588b6e5ff7569d.jpg', pos: '50% 50%', by: 'Alexandru-Bogdan Ghita', at: 'https://unsplash.com/photos/krRbXtPnAGE' }
+    };
+    // first ayah (1 to 6236) of each Madinah mushaf page, from the quran-meta package
+    this.MIST = { pron: ['Pronunciation', '#ff9b8f'], stop: ['Didn’t stop', '#ffc56b'], qal: ['No qalqalah', '#86ccff'], madd: ['Madd length', '#cdaaff'], ghun: ['Ghunnah', '#93efae'], word: ['Wrong word', '#ff9fdb'], skip: ['Missed', '#e8e37a'], other: ['Other', '#e4e4e4'] };
+    this.PG = [1,8,13,24,32,37,45,56,65,69,77,84,91,96,101,109,113,120,127,134,142,149,153,161,171,177,184,189,194,198,204,210,218,223,227,232,238,241,245,253,256,260,264,267,272,277,282,289,290,294,303,309,316,323,331,339,346,355,364,371,377,385,394,402,409,415,426,434,442,447,451,459,467,474,480,488,494,500,505,508,513,517,520,527,531,538,545,553,559,568,573,580,585,588,595,599,607,615,621,628,634,641,648,656,664,669,672,675,679,683,687,693,701,706,711,715,720,727,734,740,746,752,759,765,773,778,783,790,798,808,817,825,834,842,849,858,863,871,880,884,891,900,908,914,921,927,932,936,941,947,955,966,977,985,992,998,1006,1012,1022,1028,1036,1042,1050,1059,1075,1085,1092,1098,1104,1110,1114,1118,1125,1133,1142,1150,1161,1169,1177,1186,1194,1201,1206,1213,1222,1230,1236,1242,1249,1256,1262,1267,1272,1276,1283,1290,1297,1304,1308,1315,1322,1329,1335,1342,1347,1353,1358,1365,1371,1379,1385,1390,1398,1407,1418,1426,1435,1443,1453,1462,1471,1479,1486,1493,1502,1511,1519,1527,1536,1545,1555,1562,1571,1582,1591,1601,1611,1619,1627,1634,1640,1649,1660,1666,1675,1683,1692,1700,1708,1713,1721,1726,1736,1742,1750,1756,1761,1769,1775,1784,1793,1803,1818,1834,1854,1873,1893,1908,1916,1928,1936,1944,1956,1966,1974,1981,1989,1995,2004,2012,2020,2030,2037,2047,2057,2068,2079,2088,2096,2105,2116,2126,2134,2145,2156,2161,2168,2175,2186,2194,2202,2215,2224,2238,2251,2262,2276,2289,2302,2315,2327,2346,2361,2386,2400,2413,2425,2436,2447,2462,2474,2484,2494,2508,2519,2528,2541,2556,2565,2574,2585,2596,2601,2611,2619,2626,2634,2642,2651,2660,2668,2674,2691,2701,2716,2733,2748,2763,2778,2792,2802,2812,2819,2823,2828,2835,2845,2850,2853,2858,2867,2876,2888,2899,2911,2923,2933,2952,2972,2993,3016,3044,3069,3092,3116,3139,3160,3173,3182,3195,3204,3215,3223,3236,3248,3258,3266,3274,3281,3288,3296,3303,3312,3323,3330,3337,3347,3355,3364,3371,3379,3386,3393,3404,3415,3425,3434,3442,3451,3460,3470,3481,3489,3498,3504,3515,3524,3534,3540,3549,3556,3564,3569,3577,3584,3588,3596,3607,3614,3621,3629,3638,3646,3655,3664,3672,3679,3691,3699,3705,3718,3733,3746,3760,3776,3789,3813,3840,3865,3891,3915,3942,3971,3987,3997,4013,4032,4054,4064,4069,4080,4090,4099,4106,4115,4126,4133,4141,4150,4159,4167,4174,4183,4192,4200,4211,4219,4230,4239,4248,4257,4265,4273,4283,4288,4295,4304,4317,4324,4336,4348,4359,4373,4386,4399,4415,4433,4454,4474,4487,4496,4506,4516,4525,4531,4539,4546,4557,4565,4575,4584,4593,4599,4607,4612,4617,4624,4631,4646,4666,4682,4706,4727,4750,4767,4785,4811,4829,4853,4874,4896,4918,4942,4969,4996,5030,5056,5079,5087,5094,5100,5105,5111,5116,5126,5130,5136,5143,5151,5156,5162,5169,5178,5186,5193,5200,5209,5218,5223,5230,5237,5242,5254,5268,5287,5314,5332,5358,5386,5415,5430,5448,5461,5476,5495,5513,5543,5571,5597,5617,5642,5673,5703,5728,5759,5801,5830,5855,5883,5910,5932,5964,5994,6017,6044,6073,6099,6126,6138,6156,6177,6194,6208,6222];
+    // Muhammad Ayyub, one file per surah with ayah times
+    this.AUDIO_AYAH = {
+      18: { url: './audio/dcca5a8262d7a97c2187bd4965d4406d.m4a', t: [0,11.7,28.81,32.44,39.13,57.86,69.77,79.7,87.67,97.2,112.56,120.63,131.13,144.46,166.27,191.24,221.91,254.54,283.74,343.01,358.95,413.62,456.39,465.14,487.31,495.52,517.09,532.77,559.75,602.1,613.15,653.24,669.78,682.14,697.0,712.31,730.44,759.38,770.72,793.03,814.26,824.24,849.61,861.88,872.99,908.3,922.93,934.11,949.89,986.23,1020.68,1036.12,1051.14,1066.21,1082.07,1117.34,1143.35,1180.32,1200.35,1211.43,1225.25,1235.91,1250.12,1271.3,1281.96,1297.61,1309.75,1316.39,1322.0,1336.5,1348.55,1364.14,1372.11,1380.05,1406.77,1414.95,1428.06,1465.03,1476.36,1495.09,1509.62,1522.16,1563.9,1573.2,1584.88,1587.41,1616.69,1631.61,1646.16,1650.47,1665.41,1670.84,1675.31,1688.42,1706.5,1719.56,1749.81,1758.69,1774.94,1786.57,1793.7,1806.37,1831.08,1837.32,1848.03,1865.87,1879.12,1890.4,1896.18,1911.51,1946.78] },
+      36: { url: './audio/8d2631cde4b9f9a963446516fe535155.m4a', t: [0,4.65,9.9,15.93,22.05,28.76,43.57,53.73,67.55,82.76,95.01,111.18,129.38,140.36,160.0,178.76,188.55,196.6,215.69,234.16,246.73,256.34,266.34,286.85,295.94,304.98,313.26,321.78,342.26,354.3,370.05,382.04,391.58,404.51,419.5,430.13,447.22,457.74,469.47,479.82,501.45,512.0,521.04,532.17,540.92,551.78,565.21,605.02,614.37,627.1,639.82,651.73,667.43,680.39,694.15,704.5,714.95,723.93,732.4,739.06,754.7,764.84,776.12,785.11,793.21,810.0,825.26,838.92,849.06,864.78,876.07,893.34,903.03,911.15,922.33,932.57,945.76,960.71,972.67,987.79,1003.34,1021.05,1040.09,1051.53] },
+      55: { url: './audio/3fa12bb2e0cf36c697f72fb6ec0ffcd2.m4a', t: [0,4.15,9.74,16.27,21.6,27.92,35.21,43.99,50.18,58.98,65.78,76.2,83.25,92.81,104.59,118.47,128.55,135.6,145.01,151.54,158.93,168.72,175.62,185.34,194.95,204.9,210.65,219.32,228.78,239.62,249.34,256.0,265.53,292.44,302.13,317.47,327.0,340.22,349.49,366.47,376.79,388.6,397.87,407.69,415.71,425.01,434.13,443.59,450.93,461.4,467.44,476.97,486.56,495.91,512.84,522.29,540.81,551.47,560.35,569.91,579.42,589.04,596.85,606.33,615.97,625.45,632.97,642.72,653.22,662.96,670.54,679.78,688.3,698.23,711.99,721.71,732.47,742.14,750.94] },
+      67: { url: './audio/ae6172b5018e4c9dab7c8e8019a7465b.m4a', t: [0,10.48,24.16,43.94,57.18,75.13,85.73,96.42,113.95,135.81,149.16,158.28,172.67,185.42,192.52,207.65,221.99,238.11,247.59,271.57,291.24,305.29,324.34,339.38,347.74,357.46,371.77,388.57,403.77,418.3,436.17] },
+      78: { url: './audio/62454fe5a7f7d002c19abcaaa27c3ba0.m4a', t: [0,7.97,14.81,21.58,26.72,33.04,37.62,41.59,46.13,50.99,55.33,60.55,67.37,73.2,84.3,90.02,95.24,101.72,109.43,117.0,123.04,129.96,133.88,140.2,147.7,153.18,159.32,165.93,171.91,177.66,185.03,190.88,196.62,200.7,204.96,212.79,223.19,234.53,251.17,263.21,296.96] },
+      79: { url: './audio/eaf0c814ccf10244c24277130ff5edef.m4a', t: [0,4.44,9.09,12.96,17.03,21.21,25.29,28.81,34.51,38.3,46.03,52.3,58.62,64.97,69.77,74.19,81.24,87.59,95.16,100.47,105.14,108.25,112.67,115.85,120.63,127.69,135.78,146.5,151.46,157.18,162.46,169.61,173.77,178.99,190.02,196.49,202.58,207.44,212.04,217.89,227.58,234.27,241.19,247.41,252.42,263.11,275.78] },
+      80: { url: './audio/d81fca1ebe8e6a8df032dd9a1fe232f7.m4a', t: [0,3.27,8.99,14.5,20.64,24.71,29.49,34.74,42.66,45.45,50.68,56.61,62.38,66.85,71.76,74.61,78.76,85.79,89.65,95.48,100.26,105.38,112.56,119.48,126.8,133.46,138.97,144.35,148.58,152.92,157.86,162.35,167.34,176.3,182.73,188.47,193.46,205.32,211.59,216.48,223.03,226.48,233.01] },
+      81: { url: './audio/ffc328b33fc0702fb37e7e29a8a93c24.m4a', t: [0,3.27,8.8,13.06,17.21,21.0,25.42,30.33,34.85,40.54,44.3,49.82,54.0,59.12,65.83,72.28,77.11,81.03,85.16,93.94,101.49,108.57,115.7,122.25,127.92,135.03,139.42,146.42,158.59,174.24] },
+      82: { url: './audio/0ae7b6a5ab95ea3240f8be9d5fb26eb2.m4a', t: [0,5.77,10.66,14.63,18.26,24.29,36.75,41.95,51.38,57.78,64.31,70.37,75.96,83.23,90.38,95.45,103.0,109.82,118.05,129.83] },
+      83: { url: './audio/901283ad07ebe22af1dbd968923c5a56.m4a', t: [0,5.25,13.27,20.3,30.77,34.8,42.42,51.7,58.54,65.07,71.97,78.5,89.13,98.4,108.15,118.1,125.88,136.02,146.05,153.73,160.47,165.83,173.3,182.49,190.72,197.93,208.14,214.75,221.7,232.23,238.5,251.12,269.09,278.02,286.56,295.84,303.15] },
+      84: { url: './audio/79daf0c6430b1b1fe2d9314cfbeda073.m4a', t: [0,6.11,10.55,13.92,18.49,22.91,37.69,43.62,49.27,57.42,65.33,69.17,72.39,79.62,87.46,95.03,99.94,103.31,106.61,112.38,117.42,125.0,131.4,137.48,144.09,154.93] },
+      85: { url: './audio/4a3b1f9959ea0f2dc9b1680aa99a32c3.m4a', t: [0,7.5,12.3,17.68,22.91,28.37,33.52,41.17,53.58,66.32,83.25,103.81,110.26,116.3,121.5,126.12,131.4,136.73,141.3,147.44,156.68,162.85,169.25] },
+      86: { url: './audio/cf83f245e83462de6b156dd63add4464.m4a', t: [0,4.83,10.16,13.87,20.72,27.87,34.95,42.27,47.52,52.27,58.72,63.43,66.74,71.84,74.92,79.83,82.52,88.63] },
+      87: { url: './audio/1b4c8cd0d1048302163f0e5e088666cf.m4a', t: [0,4.1,7.81,11.49,16.48,22.91,27.85,41.48,45.11,50.42,55.09,59.4,64.68,70.64,75.21,79.7,84.51,89.52,95.35,99.92] },
+      88: { url: './audio/1c57d493e42f4f9898017f7ab8dbe953.m4a', t: [0,3.71,8.8,12.9,16.35,20.35,28.76,35.94,41.25,44.75,49.01,53.16,57.65,62.15,66.8,70.53,74.48,81.19,86.49,90.96,94.96,103.29,107.83,112.77,118.36,123.93,130.51] },
+      89: { url: './audio/7b732b8d164c0535c12bbdc661ab3286.m4a', t: [0,1.88,4.88,8.12,11.34,15.91,22.28,27.12,34.25,41.09,46.26,51.85,58.2,65.05,70.97,85.58,98.82,106.21,116.32,122.31,129.23,137.33,145.61,161.85,167.52,174.65,180.25,188.58,196.96,200.67,205.14] },
+      90: { url: './audio/1fb8122c804422c02472a7fa2d9d2896.m4a', t: [0,5.56,11.15,15.1,20.85,26.75,31.37,36.91,42.29,48.01,53.84,57.05,62.35,64.89,71.5,75.86,80.46,90.83,96.76,104.18,108.85] },
+      91: { url: './audio/252bd14c8d9130057197341b7192bffa.m4a', t: [0,3.42,7.37,12.07,15.99,21.19,24.89,29.73,35.11,39.92,44.72,49.29,53.66,61.36,72.75,76.85] },
+      92: { url: './audio/f3c4d1ade8883f469f1f05bef795682d.m4a', t: [0,3.66,8.18,13.58,18.02,23.01,26.41,30.54,35.87,39.31,43.49,50.97,55.22,61.49,67.97,73.98,78.03,82.73,88.06,97.05,103.37,106.61] },
+      93: { url: './audio/3d0dd1d8d6672e88491546a0e438ca47.m4a', t: [0,2.3,5.67,10.42,16.04,21.21,26.78,34.87,41.8,47.31,54.05,60.26] },
+      94: { url: './audio/d94ad071fa1fc090392eba376ff66f83.m4a', t: [0,3.87,9.17,15.65,19.7,24.76,29.81,34.53,38.37] },
+      95: { url: './audio/01b4734627db82253aa3856d7c068fbf.m4a', t: [0,5.43,10.32,15.8,26.57,33.91,45.32,51.83,59.12] },
+      96: { url: './audio/b6766950cd32c714b9805a2e027e3056.m4a', t: [0,4.99,10.19,14.13,18.29,24.27,32.73,36.39,41.72,45.48,49.24,54.83,58.36,64.39,70.92,80.33,85.94,89.23,92.63,98.43] },
+      97: { url: './audio/02c48b760f32d6a5f0584db73135c2da.m4a', t: [0,8.52,14.92,21.21,34.01,39.39] },
+      98: { url: './audio/64745d775c33c490d6acadf297822c47.m4a', t: [0,14.45,22.49,27.25,40.99,65.83,86.73,99.5,132.86] },
+      99: { url: './audio/eae837222a51e1fcbc3cc79ebc246e45.m4a', t: [0,5.33,10.19,15.31,21.34,26.8,36.39,44.38,54.57] },
+      100: { url: './audio/5d8a8d3693f8789699861619678ed494.m4a', t: [0,3.63,7.78,11.57,15.28,19.49,28.21,35.6,42.63,50.02,55.33,64.1] },
+      101: { url: './audio/8f50679cb942c3193328df8df91c79bc.m4a', t: [0,2.51,5.22,10.84,19.17,28.4,35.27,39.78,45.66,50.02,55.3,58.59] },
+      102: { url: './audio/c2be09ee40a88d63a26bb0ca671a799f.m4a', t: [0,3.32,7.52,12.46,19.33,25.6,32.05,40.44,51.51] },
+      103: { url: './audio/afe98404ddaa12795720ece336f127d6.m4a', t: [0,2.04,8.05,19.41] },
+      104: { url: './audio/4f149f8ad33d21b13d2ef260bdf25efc.m4a', t: [0,4.83,10.4,17.29,23.72,29.39,33.38,38.37,44.49,49.5] },
+      105: { url: './audio/eb6b1434edc24af4c9adbb90c935c144.m4a', t: [0,8.1,14.92,21.68,31.61,39.11] },
+      106: { url: './audio/9c481ea83ee48714bc8ce90579366de6.m4a', t: [0,4.83,13.01,19.51,35.08] },
+      107: { url: './audio/5f0be0159a19ac6cbf44a9355271e8e2.m4a', t: [0,6.09,14.39,21.5,26.67,34.14,41.98,47.54] },
+      108: { url: './audio/3fa6ac0080e29f6a6a2dff769cffee15.m4a', t: [0,6.87,10.63,15.44] },
+      109: { url: './audio/bc099822d4e0723c57e7898f097f31fa.m4a', t: [0,7.21,15.05,23.88,31.32,40.1,45.51] },
+      110: { url: './audio/17a891d7cad131f86cd9e9f0c11ccfbd.m4a', t: [0,6.32,14.92,24.53] },
+      111: { url: './audio/93b876eb80d039bc6b26416bef604a82.m4a', t: [0,6.92,13.66,18.86,24.32,31.29] },
+      112: { url: './audio/0d7173afef9a7d461822cf50bb679e88.m4a', t: [0,3.42,6.19,9.74,14.37] },
+      113: { url: './audio/b90a37386d8e5a2df2a1e907c82d2d56.m4a', t: [0,3.97,8.05,13.87,20.3,25.89] },
+      114: { url: './audio/b17740561bb5004361bd94a1729592c0.m4a', t: [0,6.43,11.23,16.59,24.56,33.36,40.62] }
+    };
+    // full Quran text (Uthmani, quran-json 3.1.2, CC-BY-4.0) loaded from an uploaded file
+    this.QURL = './assets/2a0723c454cbde7ac82fdb51cf3f3889.json';
+    // tajweed colours: Global Quran's quran-tajweed edition, carried onto this text. One letter before each run names its rule
+    this.TURL = './assets/0148e957f4daf06011b631efbb6d3697.json';
+    // word start times for Al-Husary, in 1/100 s from the start of the ayah (quran-align by cpfair, CC BY 4.0)
+    this.WURL = './assets/97ea6f26b99f1cc1c81064fa6b3fd53b.json';
+    this.TJ = { sl: ['Silent', '#93a09a'], m2: ['Madd, 2 counts', '#f2d46b'], mp: ['Madd, 2, 4 or 6', '#ffab5c'], mo: ['Madd, 4 or 5', '#ff8f86'], mn: ['Madd, 6 counts', '#ff5f7e'], q: ['Qalqalah', '#6ec6ff'], ik: ['Ikhfa', '#c3a6ff'], iq: ['Iqlab', '#5fe0d0'], gh: ['Ghunnah', '#7be37b'], ig: ['Idgham with ghunnah', '#b5e655'], iw: ['Idgham without ghunnah', '#d0ab84'], ic: ['Idgham of close letters', '#e59be8'] };
+    this.TJR = { h: 'sl', s: 'sl', l: 'sl', n: 'm2', p: 'mp', o: 'mo', m: 'mn', q: 'q', f: 'ik', c: 'ik', i: 'iq', g: 'gh', a: 'ig', w: 'ig', u: 'iw', d: 'ic', b: 'ic' };
+    this.mark = mark;
+    const I = {
+      book: ['M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z', 'M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z'],
+      spark: ['M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z', 'M19 15v4M17 17h4'],
+      cal: ['M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z', 'M16 2v4M8 2v4M3 10h18'],
+      rev: ['M3 12a9 9 0 1 0 3-6.7L3 8', 'M3 3v5h5'],
+      home: ['M3 11l9-8 9 8', 'M5 10v10h14V10M10 20v-6h4v6'],
+      target: ['M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0z', 'M16 12a4 4 0 1 1-8 0a4 4 0 0 1 8 0z'],
+      award: ['M18 9a6 6 0 1 1-12 0a6 6 0 0 1 12 0z', 'M8.5 14L7 22l5-3 5 3-1.5-8'],
+      gear: ['M15 12a3 3 0 1 1-6 0a3 3 0 0 1 6 0z', 'M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1']
+    };
+
+
+    this.SURAHS = [["Al-Fatihah","الفاتحة",7],["Al-Baqarah","البقرة",286],["Ali 'Imran","آل عمران",200],["An-Nisa","النساء",176],["Al-Ma'idah","المائدة",120],["Al-An'am","الأنعام",165],["Al-A'raf","الأعراف",206],["Al-Anfal","الأنفال",75],["At-Tawbah","التوبة",129],["Yunus","يونس",109],["Hud","هود",123],["Yusuf","يوسف",111],["Ar-Ra'd","الرعد",43],["Ibrahim","ابراهيم",52],["Al-Hijr","الحجر",99],["An-Nahl","النحل",128],["Al-Isra","الإسراء",111],["Al-Kahf","الكهف",110],["Maryam","مريم",98],["Taha","طه",135],["Al-Anbya","الأنبياء",112],["Al-Hajj","الحج",78],["Al-Mu'minun","المؤمنون",118],["An-Nur","النور",64],["Al-Furqan","الفرقان",77],["Ash-Shu'ara","الشعراء",227],["An-Naml","النمل",93],["Al-Qasas","القصص",88],["Al-'Ankabut","العنكبوت",69],["Ar-Rum","الروم",60],["Luqman","لقمان",34],["As-Sajdah","السجدة",30],["Al-Ahzab","الأحزاب",73],["Saba","سبإ",54],["Fatir","فاطر",45],["Ya-Sin","يس",83],["As-Saffat","الصافات",182],["Sad","ص",88],["Az-Zumar","الزمر",75],["Ghafir","غافر",85],["Fussilat","فصلت",54],["Ash-Shuraa","الشورى",53],["Az-Zukhruf","الزخرف",89],["Ad-Dukhan","الدخان",59],["Al-Jathiyah","الجاثية",37],["Al-Ahqaf","الأحقاف",35],["Muhammad","محمد",38],["Al-Fath","الفتح",29],["Al-Hujurat","الحجرات",18],["Qaf","ق",45],["Adh-Dhariyat","الذاريات",60],["At-Tur","الطور",49],["An-Najm","النجم",62],["Al-Qamar","القمر",55],["Ar-Rahman","الرحمن",78],["Al-Waqi'ah","الواقعة",96],["Al-Hadid","الحديد",29],["Al-Mujadila","المجادلة",22],["Al-Hashr","الحشر",24],["Al-Mumtahanah","الممتحنة",13],["As-Saf","الصف",14],["Al-Jumu'ah","الجمعة",11],["Al-Munafiqun","المنافقون",11],["At-Taghabun","التغابن",18],["At-Talaq","الطلاق",12],["At-Tahrim","التحريم",12],["Al-Mulk","الملك",30],["Al-Qalam","القلم",52],["Al-Haqqah","الحاقة",52],["Al-Ma'arij","المعارج",44],["Nuh","نوح",28],["Al-Jinn","الجن",28],["Al-Muzzammil","المزمل",20],["Al-Muddaththir","المدثر",56],["Al-Qiyamah","القيامة",40],["Al-Insan","الانسان",31],["Al-Mursalat","المرسلات",50],["An-Naba","النبإ",40],["An-Nazi'at","النازعات",46],["'Abasa","عبس",42],["At-Takwir","التكوير",29],["Al-Infitar","الإنفطار",19],["Al-Mutaffifin","المطففين",36],["Al-Inshiqaq","الإنشقاق",25],["Al-Buruj","البروج",22],["At-Tariq","الطارق",17],["Al-A'la","الأعلى",19],["Al-Ghashiyah","الغاشية",26],["Al-Fajr","الفجر",30],["Al-Balad","البلد",20],["Ash-Shams","الشمس",15],["Al-Layl","الليل",21],["Ad-Duhaa","الضحى",11],["Ash-Sharh","الشرح",8],["At-Tin","التين",8],["Al-'Alaq","العلق",19],["Al-Qadr","القدر",5],["Al-Bayyinah","البينة",8],["Az-Zalzalah","الزلزلة",8],["Al-'Adiyat","العاديات",11],["Al-Qari'ah","القارعة",11],["At-Takathur","التكاثر",8],["Al-'Asr","العصر",3],["Al-Humazah","الهمزة",9],["Al-Fil","الفيل",5],["Quraysh","قريش",4],["Al-Ma'un","الماعون",7],["Al-Kawthar","الكوثر",3],["Al-Kafirun","الكافرون",6],["An-Nasr","النصر",3],["Al-Masad","المسد",5],["Al-Ikhlas","الإخلاص",4],["Al-Falaq","الفلق",5],["An-Nas","الناس",6]];
+    // the tab bar: one window per goal
+    this.TABS = [
+      { label: 'Khatm', icon: I.book, unit: 'pages', min: 1, max: 20, val: 5, target: new Date(2027, 2, 10) },
+      { label: 'Hifz', icon: I.spark, unit: 'ayahs', min: 1, max: 15, val: 3, target: new Date(2032, 5, 1) },
+      null, // was Al-Kahf: saved paces are stored by position, so the slot stays
+      { label: 'Revision', icon: I.rev, unit: 'pages', min: 1, max: 10, val: 2, target: new Date(2027, 0, 3) }
+    ];
+    const cv = (a, b, c) => 'radial-gradient(circle at 28% 22%, rgba(255,255,255,.32), transparent 42%), radial-gradient(circle, transparent 37%, rgba(255,255,255,.22) 37.6%, transparent 39.5%), repeating-conic-gradient(from 11.25deg, rgba(255,255,255,.08) 0deg 22.5deg, transparent 22.5deg 45deg), linear-gradient(140deg, ' + a + ', ' + b + ' 55%, ' + c + ')';
+    this.COVERS = [cv('#3cc4b4', '#1f6f66', '#0e3b36'), cv('#7fb08a', '#2f5d4a', '#16302a'), cv('#5f97ad', '#245066', '#122a36')];
+
+    this.state = {
+      tab: 0, win: 0, wout: false, swN: 0,
+      vals: this.TABS.map((t) => (t ? t.val : 1)), power: [true, true, true, true],
+      dialT: 0, bright: 20, bgB: 75,
+      rUndo: null, vDay: '', recNext: '',
+      tx: false, clock: '--:--:--', toast: '', toastOn: false, points: 0, streak: 0, pw: 0,
+      introDone: false, narrow: false, indL: '0px', indW: '0px',
+      aQ: '', aPlay: false, aT: 0, aD: 0, kTrack: 0, kPrev: 0, cw: 0, rec: 'husary', bg: 'makkah', pic: '', look: false, speed: 1, now: -1, cue: false, tj: false, tjReady: false,
+      hOrder: 'rev', hSurah: 114, hAyah: 1, hFull: [], hPart: {}, hList: false, hToday: 0, hDay: '', qReady: false,
+      hHide: false, rep: 1, repN: 0, pend: false, stop: 'surah', stopAt: 0, picking: false, fs: false, fsV: 'half', fsOpt: false, teach: false, sel: null, note: '', marks: [], hBonus: false,
+      rLast: {}, rQ: [], rHave: false, rTrack: 114,
+      step: 1, first: true, goal: 'read', amt: 10, unit: 'pages', rSurah: 1, rRead: 0, sDay: ''
+    };
+    this.tw = {}; this.mx = 0; this.my = 0; this.px = 0; this.py = 0; this.drag = false; this.reduce = false;
+    this.b0 = 90;
+    this.at = {}; // where each player is: {n: surah, k: ayah}
+    this.load();
+    this.fmtD = (d, y) => d.toLocaleDateString('en-US', y ? { month: 'short', day: 'numeric', year: 'numeric' } : { month: 'short', day: 'numeric' });
+    this.loop = () => {
+      if (!this.reduce && !this.state.narrow) {
+        this.px += (this.mx - this.px) * 0.05; this.py += (this.my - this.py) * 0.05;
+        const room = document.querySelector('.hv-room'), ui = document.querySelector('.hv-ui');
+        if (room) room.style.transform = 'scale(1.04) translate(' + (this.px * 18).toFixed(2) + 'px,' + (this.py * 12).toFixed(2) + 'px)';
+        if (ui) ui.style.transform = 'rotateY(' + (this.px * 4).toFixed(3) + 'deg) rotateX(' + (-this.py * 3).toFixed(3) + 'deg) translate(' + (this.px * -14).toFixed(2) + 'px,' + (this.py * -10).toFixed(2) + 'px)';
+      }
+      const dlg = this.state.fs ? 'fs' : this.state.step ? (this.state.first ? '' : 'su') : this.state.look ? 'su' : '';
+      if (dlg !== this.dlg) {
+        if (dlg) { this.from = this.opener; const el = document.querySelector('.' + dlg + ' button'); if (el) el.focus({ preventScroll: true }); }
+        else if (this.from && this.from.isConnected) this.from.focus({ preventScroll: true });
+        this.dlg = dlg;
+      }
+      const S = this.state, at = S.fs ? S.fsV + S.hSurah + ':' + S.hAyah + ':' + window.innerWidth : '';
+      if (at !== this.fsAt) { this.fsAt = at; const el = at && document.querySelector('.fs-a.cur'); if (el) {
+          // scroll only the text: scrollIntoView also slides the whole reader off the top
+          const box = el.closest('.fs-body'), q = el.getBoundingClientRect(), w = box.getBoundingClientRect();
+          box.scrollTo({ top: box.scrollTop + q.top - w.top - Math.max(0, (w.height - q.height) / 2), behavior: this.reduce ? 'auto' : 'smooth' });
+        } }
+      const pk = S.fs && S.sel && !this.wd ? S.sel.g + ':' + S.sel.b : '';
+      if (pk !== this.selAt) {
+        this.selAt = pk;
+        const el = pk && document.querySelector('.fs-w1.sel');
+        if (el) { // the panel just opened: bring the picked words back if it covered them
+          const box = el.closest('.fs-body'), q = el.getBoundingClientRect(), w = box.getBoundingClientRect();
+          if (q.top < w.top || q.bottom > w.bottom) box.scrollTop += q.top - w.top - Math.max(0, (w.height - q.height) / 2);
+        }
+      }
+      if (this.follow) { // a skipped-to word may be off screen in a long ayah
+        this.follow = false;
+        const el = document.querySelector('.fs .now');
+        if (el) {
+          const box = el.closest('.fs-body'), q = el.getBoundingClientRect(), w = box.getBoundingClientRect();
+          if (q.top < w.top || q.bottom > w.bottom) box.scrollTop += q.top - w.top - Math.max(0, (w.height - q.height) / 2);
+        }
+      }
+      if (this.state.aPlay) this.checkSeg(); // every frame: timeupdate alone lets the next ayah bleed in
+      this.raf = requestAnimationFrame(this.loop);
+    };
+    this.onA = {
+      play: () => this.setState({ aPlay: true }),
+      // at the end of a file 'pause' comes before 'ended', which changes the reciter itself
+      pause: () => { const q = !this.audio().ended && this.nextQ; if (q) this.nextQ = ''; this.setState(Object.assign({ aPlay: false, pend: false }, this.state.recNext && !this.audio().ended ? { rec: this.state.recNext, recNext: '' } : {}), () => { if (q) this.goQ(q); }); },
+      timeupdate: (e) => { this.setState({ aT: e.target.currentTime }); this.checkSeg(); },
+      loadedmetadata: (e) => { this.setState({ aD: e.target.duration || 0 }); if (this.pendingSeek != null) { e.target.currentTime = this.pendingSeek; this.pendingSeek = null; } },
+      ended: () => (this.nextQ ? this.switchQ() : this.state.aQ === 'hifz' && this.seg() ? this.ayahEnd() : this.onEnded()),
+      // sound ran dry: say so if it lasts, and carry on by itself once more has loaded
+      waiting: () => { clearTimeout(this.dry); this.dry = setTimeout(() => { const a = this.audio(); if (a && !a.paused && a.readyState < 3) this.toast('Waiting for the connection…'); }, 2500); },
+      error: () => {
+        if (!this.state.aQ) return;
+        this.curU = ''; this.pendingSeek = null; this.nextQ = ''; this.nextR = 0; // asked for afresh next time
+        this.setState({ aPlay: false, pend: false });
+        this.toast('The recitation couldn’t load · check your connection');
+      }
+    };
+  }
+  componentDidMount() {
+    const mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    this.reduce = !!(mq && mq.matches);
+    this.onResize = () => {
+      const narrow = window.innerWidth <= 900;
+      if (narrow !== this.state.narrow) this.setState({ narrow }, () => this.measure()); else this.measure();
+      if (narrow || this.reduce) this.clearPar();
+    };
+    window.addEventListener('resize', this.onResize);
+    this.onKey = (e) => { if (e.key !== 'Escape') return; if (this.state.step) { if (!this.state.first) this.closeSetup(); } else if (this.state.fs) this.closeRead(); else if (this.state.look) { this.setState({ look: false }); this.save(); } };
+    window.addEventListener('keydown', this.onKey);
+    this.onPaste = (e) => {
+      const d = e.clipboardData, f = d && Array.from(d.files).find((x) => /^image\//.test(x.type));
+      if (!this.state.look || this.state.step || !d) return;
+      e.preventDefault();
+      if (f) this.usePic(f); else this.toast('That’s a link or text. Copy the picture itself, or save it and choose it');
+    };
+    window.addEventListener('paste', this.onPaste);
+    this.onUp = () => { if (this.wd) { this.wd = null; this.setState({}); } }; // the panel opens once the finger lifts, so the text holds still during a drag
+    ['pointerup', 'pointercancel'].forEach((k) => window.addEventListener(k, this.onUp));
+    this.setState({ narrow: window.innerWidth <= 900 }, () => this.measure());
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => this.measure());
+    const a = this.audio();
+    if (a) Object.keys(this.onA).forEach((k) => a.addEventListener(k, this.onA[k]));
+    this.mt = setTimeout(() => this.measure(), 700);
+    if (window.fetch) fetch(this.QURL).then((r) => r.json()).then((d) => { this.Q = d.t.map((x) => x.map((v) => this.tanween(v))); this.setState({ qReady: true }, () => { const S = this.state, p = this.portion(); if (p && !p.over && !S.aQ && S.kTrack === S.rSurah - 1) { const n = this.fromGi(p.a)[0] - 1; this.setState({ kTrack: n, kPrev: n }); } }); }).catch(() => this.setState({ qFail: true }));
+    if (window.fetch) fetch(this.HURL).then((r) => r.json()).then((d) => { this.H = d; this.setState({ hReady: true }); }).catch(() => this.setState({ hFail: true }));
+    if (window.fetch) fetch(this.WURL).then((r) => r.json()).then((d) => { this.WT = d; }).catch(() => { /* the ayah still lights up without word times */ });
+    if (this.state.tj) this.loadTj();
+    if (a) a.defaultPlaybackRate = a.playbackRate = this.state.speed;
+    this.iv = setInterval(() => this.tick(), 1000);
+    this.tick();
+    this.raf = requestAnimationFrame(this.loop);
+    this.it = setTimeout(() => { this.tween('dialT', this.tOf(0, this.state.vals), 1200); this.tween('bright', this.b0, 1200); }, this.reduce ? 0 : 1300);
+    this.id = setTimeout(() => this.setState({ introDone: true }), this.reduce ? 0 : 2600);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('resize', this.onResize);
+    window.removeEventListener('keydown', this.onKey);
+    window.removeEventListener('paste', this.onPaste);
+    ['pointerup', 'pointercancel'].forEach((k) => window.removeEventListener(k, this.onUp));
+    const a = this.audio();
+    if (a) { a.pause(); Object.keys(this.onA).forEach((k) => a.removeEventListener(k, this.onA[k])); }
+    [this.mt, this.it, this.id, this.toastT, this.winT].forEach(clearTimeout);
+    clearInterval(this.iv);
+    cancelAnimationFrame(this.raf);
+    Object.keys(this.tw).forEach((k) => cancelAnimationFrame(this.tw[k]));
+  }
+  loadTj() {
+    if (this.TT || this.tjBusy) return;
+    this.tjBusy = true;
+    fetch(this.TURL).then((r) => r.json()).then((d) => { this.TT = d; this.setState({ tjReady: true }); })
+      .catch(() => { this.setState({ tj: false }); this.toast('The tajweed colours couldn’t load'); }).then(() => { this.tjBusy = false; });
+  }
+  // some browsers (older Safari) unjoin Arabic letters when a word is split into coloured pieces: measure it
+  splits() {
+    if (this.zw === undefined) {
+      const box = document.createElement('div');
+      box.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;font:80px 'Wird Quran'";
+      box.innerHTML = '<span>ببب</span><br><span><i style="font-style:normal;color:red">ب</i><i style="font-style:normal">ب</i><i style="font-style:normal;color:red">ب</i></span>';
+      document.body.appendChild(box);
+      const w = box.querySelectorAll('span');
+      this.zw = Math.abs(w[0].getBoundingClientRect().width - w[1].getBoundingClientRect().width) > 2;
+      box.remove();
+    }
+    return this.zw;
+  }
+  // one ayah as words, each a list of [rule, letters]
+  segs(g) {
+    this.sg = this.sg || {};
+    if (this.sg[g]) return this.sg[g];
+    const x = this.fromGi(g), z = this.splits(), J = '\u200D', ends = /[بتثجحخسشصضطظعغفقكلمنهيئىـ][\u064B-\u065F\u0670\u06D6-\u06ED\u08F0-\u08F2]*$/, starts = /^[\u0622-\u064A\u0671]/;
+    return (this.sg[g] = this.TT[x[0] - 1][x[1] - 1].split(' ').map((w) => {
+      const R = w.match(/[a-z.][^a-z.]*/g).map((r) => [r[0], r.slice(1)]);
+      if (z) for (let k = 0; k < R.length - 1; k++) if (ends.test(R[k][1]) && starts.test(R[k + 1][1])) { R[k][1] += J; R[k + 1][1] = J + R[k + 1][1]; }
+      return R;
+    }));
+  }
+  setSpeed() {
+    const o = [1, 0.75, 0.5], speed = o[(o.indexOf(this.state.speed) + 1) % 3], a = this.audio();
+    if (a) a.defaultPlaybackRate = a.playbackRate = speed;
+    this.setState({ speed }, () => this.save());
+  }
+  // the person's own background: shrunk, then kept in this browser only
+  usePic(file) {
+    const bad = () => this.toast('That picture couldn’t be opened. Try a JPG or PNG');
+    if (!file || !/^image\//.test(file.type)) { bad(); return; }
+    const rd = new FileReader();
+    rd.onerror = bad;
+    rd.onload = () => {
+      const im = new Image();
+      im.onerror = bad;
+      im.onload = () => {
+        const k = Math.min(1, 1920 / Math.max(im.width, im.height)), c = document.createElement('canvas');
+        c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+        c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+        const pic = c.toDataURL('image/jpeg', 0.82);
+        this.setState({ pic, bg: 'own' });
+        try { localStorage.setItem('wird-bg', pic); this.toast('Your picture is set'); } catch (e) { this.toast('Set for now, but this browser has no room to keep it'); }
+      };
+      im.src = rd.result;
+    };
+    rd.readAsDataURL(file);
+  }
+  dropPic() {
+    try { localStorage.removeItem('wird-bg'); } catch (e) { /* storage blocked: nothing was kept */ }
+    this.setState({ pic: '', bg: 'makkah' });
+  }
+  // the source writes open tanween with U+0657, U+065E and U+0656, which the font draws as other signs
+  tanween(v) { return v.replace(/\u0657/g, '\u08F0').replace(/\u065E/g, '\u08F1').replace(/\u0656/g, '\u08F2').replace(/\u2009/g, ''); }
+  audio() { return document.querySelector('.hv-audio'); }
+  clearPar() {
+    const room = document.querySelector('.hv-room'), ui = document.querySelector('.hv-ui');
+    if (room) room.style.transform = '';
+    if (ui) ui.style.transform = '';
+  }
+  measure() {
+    const el = document.querySelectorAll('.hv-tab')[Math.min(this.state.tab, 2)];
+    if (!el) return;
+    const indL = el.offsetLeft + 'px', indW = el.offsetWidth + 'px';
+    if (indL !== this.state.indL || indW !== this.state.indW) this.setState({ indL, indW });
+  }
+  tween(key, to, ms, start) {
+    cancelAnimationFrame(this.tw[key]);
+    if (this.reduce || ms <= 0) { this.setState({ [key]: to }); return; }
+    const from = start === undefined ? this.state[key] : start, t0 = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - t0) / ms), e = 1 - Math.pow(1 - p, 3);
+      this.setState({ [key]: from + (to - from) * e });
+      if (p < 1) this.tw[key] = requestAnimationFrame(step);
+    };
+    this.tw[key] = requestAnimationFrame(step);
+  }
+  toast(msg) {
+    clearTimeout(this.toastT);
+    this.setState({ toast: msg, toastOn: true });
+    this.toastT = setTimeout(() => this.setState({ toastOn: false }), 2400);
+  }
+  un(i, v) { const u = this.TABS[i].unit; return v === 1 ? u.slice(0, -1) : u; }
+  tOf(i, vals) { const T = this.TABS[i]; return (vals[i] - T.min) / (T.max - T.min); }
+  leftOf(i) {
+    const s = this.state;
+    return [Math.ceil(this.sizeOf(this.span(s.rSurah, 114)) * (1 - s.rRead)), 6236 - this.memoCount(), 0, Math.ceil(this.sizeOf(s.rQ))][i];
+  }
+  finishOf(i, v) {
+    const d = new Date(); d.setHours(0, 0, 0, 0);
+    d.setDate(d.getDate() + Math.ceil(this.leftOf(i) / v));
+    return d;
+  }
+  pace(i) {
+    const s = this.state, T = this.TABS[i], v = s.vals[i], now = new Date(), left = this.leftOf(i);
+    const fin = this.finishOf(i, v), on = s.power[i];
+    const finish = left <= 0 ? 'All done · target ' + this.fmtD(T.target, true) : 'Finish ' + this.fmtD(fin, fin.getFullYear() !== now.getFullYear()) + ' · target ' + this.fmtD(T.target, T.target.getFullYear() !== fin.getFullYear());
+    const st = !on ? { l: 'Paused', c: '#a3a69f' } : left <= 0 || fin <= T.target ? { l: 'On track', c: '#7ee8d0' } : { l: 'Behind target', c: '#ffad5c' };
+    return { val: v, unit: this.un(i, v), finish, st, dec: () => this.step(i, -1), inc: () => this.step(i, 1) };
+  }
+  step(i, d) {
+    const T = this.TABS[i], vals = this.state.vals.slice();
+    vals[i] = Math.max(T.min, Math.min(T.max, vals[i] + d));
+    this.setState({ vals });
+  }
+  pick(i) {
+    const s = this.state;
+    if (i === s.tab) return;
+    this.setState({ tab: i, wout: !this.reduce }, () => this.measure());
+    clearTimeout(this.winT);
+    // the open window flies back, then the goal's own window comes forward
+    this.winT = setTimeout(() => {
+      this.setState({ win: i, wout: false, swN: this.state.swN + 1 });
+      if (i === 0) this.tween('dialT', this.tOf(0, this.state.vals), 900, 0);
+    }, this.reduce ? 0 : 380);
+  }
+  setVal(v) {
+    const vals = this.state.vals.slice();
+    vals[0] = Math.max(1, Math.min(20, v));
+    this.setState({ vals });
+    this.tween('dialT', this.tOf(0, vals), 700);
+  }
+  dialPos(e) {
+    const r = e.currentTarget.getBoundingClientRect();
+    let a = Math.atan2(e.clientX - (r.left + r.width / 2), (r.top + r.height / 2) - e.clientY) * 180 / Math.PI;
+    if (a > 135 || a < -135) a = a > 0 ? 135 : -135;
+    const t = (a + 135) / 270, vals = this.state.vals.slice();
+    vals[0] = Math.round(1 + t * 19);
+    cancelAnimationFrame(this.tw.dialT);
+    this.setState({ dialT: t, vals });
+  }
+  dDown(e) {
+    if (!this.state.power[0]) return;
+    if (e.currentTarget.setPointerCapture) e.currentTarget.setPointerCapture(e.pointerId);
+    this.drag = true;
+    this.dialPos(e);
+  }
+  dUp() {
+    if (!this.drag) return;
+    this.drag = false;
+    const v = this.state.vals[0];
+    this.tween('dialT', this.tOf(0, this.state.vals), 700);
+    this.toast('Daily pace set to ' + v + ' ' + this.un(0, v) + ' · finish ' + this.fmtD(this.finishOf(0, v), true));
+  }
+  togglePw() {
+    const power = this.state.power.slice();
+    power[0] = !power[0];
+    this.setState({ power });
+    this.toast('Khatm ' + (power[0] ? 'resumed' : 'paused'));
+  }
+  // audio: one <audio> element plays every recitation, so it keeps playing across windows
+  surahOf(q) { const s = this.state; return { khatm: s.kTrack + 1, hifz: s.hSurah, rev: s.rTrack }[q]; }
+  // one surah as parts {u: url, a: first ayah, t: ayah times}, by the chosen reciter where there is a recording
+  track(q) {
+    const n = this.surahOf(q), A = this.AUDIO_AYAH[n];
+    const ayyub = A ? { by: 'Muhammad Ayyub', parts: [{ u: A.url, a: 1, t: A.t }], len: A.t[A.t.length - 1] } : null;
+    if (this.state.rec === 'ayyub' && ayyub) return ayyub;
+    const H = this.H && this.H[n];
+    if (!H) return this.state.hFail ? ayyub : null;
+    let a = 1, len = 0;
+    const parts = H.map((x) => { const o = { u: x[0], a, t: x[1], off: len }; a += x[1].length - 1; len += x[1][x[1].length - 1]; return o; });
+    return { by: 'Mahmoud Khalil Al-Husary', parts, len };
+  }
+  partOf(T, k) { return T.parts.slice().reverse().find((x) => x.a <= k); }
+  keptAt(q) { const m = this.at[q]; return m && m.n === this.surahOf(q) ? m.k : 1; }
+  partAt() { const T = this.track(this.state.aQ); return T && T.parts.find((x) => x.u === this.curU); }
+  playAt(part, sec) {
+    const a = this.audio();
+    this.stopG = 0;
+    this.nextQ = ''; this.nextR = 0; // whatever was waiting for its turn is dropped by a new choice
+    if (this.state.pend) this.setState({ pend: false });
+    if (this.curU !== part.u) { this.curU = part.u; a.src = part.u; this.pendingSeek = sec; this.setState({ aT: sec }); }
+    else if (sec != null) { if (this.pendingSeek != null) this.pendingSeek = sec; else a.currentTime = sec; }
+    const p = a.play();
+    if (p && p.catch) p.catch((e) => { if (e && e.name === 'NotAllowedError') this.toast('Press play again to start the audio'); }); // a file that can't load is dealt with by 'error'
+  }
+  startQ(q) {
+    const S = this.state;
+    if (S.aPlay && S.aQ && S.aQ !== q) {
+      this.nextQ = q; this.nextR = 0;
+      if (!S.pend) this.askStop();
+      this.toast('Starts when this ayah ends');
+      return true;
+    }
+    if (S.recNext) { this.setState({ rec: S.recNext, recNext: '' }, () => this.startQ(q)); return true; } // a fresh start uses the reciter just chosen
+    const a = this.audio(), T = this.track(q);
+    if (!a) return false;
+    if (!T) {
+      a.pause();
+      this.setState({ aQ: q, aPlay: false });
+      this.toast(this.state.hFail ? 'The recitations couldn’t load. Reopen this page' : 'Recitations are still loading · try again in a moment');
+      return false;
+    }
+    this.setState({ aQ: q });
+    const g = q === 'hifz' ? this.seg() : null;
+    if (g) {
+      const s = this.state, id = this.gi(s.hSurah, s.hAyah), t = T.by !== 'Muhammad Ayyub' && this.WT && this.WT[id - 1], k = s.cue && t && Math.floor(s.now / 1000) === id ? s.now % 1000 : 0;
+      if (s.cue) this.setState({ cue: false });
+      this.playAt(g.part, k ? g[0] + t[k] / 100 + 0.01 : g[0]);
+    }
+    else { const n = this.surahOf(q), k = this.keptAt(q), part = this.partOf(T, k); this.at[q] = { n, k }; this.playAt(part, part.t[k - part.a]); }
+    return true;
+  }
+  toggleQ(q) {
+    const a = this.audio(), s = this.state;
+    if (s.aQ === q && s.aPlay && a) {
+      if (s.pend) { this.nextQ = ''; this.setState({ pend: false }); this.toast('Keeps playing'); } else this.askStop();
+      return;
+    }
+    // after a stop, carry on with the next ayah
+    if (q === 'hifz' && s.stop !== 'ayah' && this.stopG && this.stopG === this.gi(s.hSurah, s.hAyah) && this.stopG < 6236) {
+      const nx = this.fromGi(this.stopG + 1);
+      this.setState({ hSurah: nx[0], hAyah: nx[1], repN: 0 }, () => this.startQ('hifz'));
+      return;
+    }
+    if (q === 'hifz' && s.aQ !== 'hifz') this.setState({ repN: 0 });
+    this.startQ(q);
+  }
+  // recitation only ever stops at the end of an ayah
+  askStop() {
+    const a = this.audio(), x = this.partAt();
+    if (this.pendingSeek != null || !x) { a.pause(); return; } // nothing has been recited yet
+    if (this.state.aQ !== 'hifz') { this.pendAt = x.t.find((t) => t > a.currentTime + 0.04); if (!this.pendAt) { a.pause(); return; } }
+    this.setState({ pend: true });
+    this.toast('Stops at the end of this ayah · press again to keep playing');
+  }
+  snap(part, sec) { return part.t.slice(0, -1).filter((t) => t <= sec + 0.06).pop() || part.t[0]; }
+  gi(n, k) { let g = k; for (let j = 0; j < n - 1; j++) g += this.SURAHS[j][2]; return g; }
+  fromGi(g) { let n = 1; while (g > this.SURAHS[n - 1][2]) g -= this.SURAHS[n++ - 1][2]; return [n, g]; }
+  // first and last ayah (1 to 6236) shown together: one ayah, half a mushaf page or a full one
+  chunk(v, cur = this.gi(this.state.hSurah, this.state.hAyah)) {
+    if (v === 'ayah') return [cur, cur];
+    let p = this.PG.length - 1;
+    while (this.PG[p] > cur) p--;
+    const lo = this.PG[p], hi = (this.PG[p + 1] || 6237) - 1;
+    if (v !== 'half' || !this.Q || lo === hi) return [lo, hi];
+    const len = this.span(lo, hi).map((g) => { const x = this.fromGi(g); return this.Q[x[0] - 1][x[1] - 1].length; }), all = len.reduce((t, x) => t + x, 0);
+    let c = 0, sum = len[0];
+    while (c < len.length - 2 && sum + len[c + 1] / 2 < all / 2) sum += len[++c];
+    return cur <= lo + c ? [lo, lo + c] : [lo + c + 1, hi];
+  }
+  lastAyah() {
+    const s = this.state, cur = this.gi(s.hSurah, s.hAyah);
+    if (s.stop === 'ayah') return cur;
+    if (s.stop === 'page') return this.chunk(s.fsV === 'half' ? 'half' : 'full')[1];
+    if (s.stop === 'go') return 6236;
+    if (s.stop === 'pick' && s.stopAt >= cur) return s.stopAt;
+    return this.gi(s.hSurah, this.SURAHS[s.hSurah - 1][2]);
+  }
+  goGi(g) {
+    this.stopG = 0; // an ayah chosen by hand is the one to play
+    const s = this.state, x = this.fromGi(Math.max(1, Math.min(6236, g))), on = s.aQ === 'hifz' && s.aPlay;
+    this.setState({ hSurah: x[0], hAyah: x[1], repN: 0, cue: false, hHide: false }, () => { if (on) this.startQ('hifz'); });
+  }
+  tapAyah(g) {
+    const s = this.state, x = this.fromGi(g);
+    if (!s.picking) { this.goGi(g); return; }
+    if (g < this.gi(s.hSurah, s.hAyah)) { this.toast('Pick an ayah at or after the one being read'); return; }
+    this.setState({ stop: 'pick', stopAt: g, picking: false, fsOpt: false });
+    this.toast('Stops after ' + this.SURAHS[x[0] - 1][0] + ' ' + x[1]);
+  }
+  closeRead() { this.setState({ fs: false, fsOpt: false, picking: false, teach: false, sel: null, note: '' }); }
+  // teaching mode: tap a word, tap another in the same ayah to stretch the highlight, or drag with a mouse
+  tapWord(g, i) {
+    const x = this.state.sel;
+    if (this.dragged) { this.dragged = false; return; }
+    if (x && x.g === g && x.a === x.b) this.setState({ sel: x.a === i ? null : { g, a: Math.min(x.a, i), b: Math.max(x.a, i) } });
+    else this.setState({ sel: { g, a: i, b: i }, note: '' });
+  }
+  dragWord(e, g, i) {
+    if (e.type === 'pointerdown') {
+      if (e.target.hasPointerCapture && e.target.hasPointerCapture(e.pointerId)) e.target.releasePointerCapture(e.pointerId); // touch: let the words under the finger hear it
+      this.wd = { g, i }; this.dragged = false; return; }
+    if (e.buttons !== 1 || !this.wd || this.wd.g !== g) return;
+    this.dragged = this.wd.i !== i;
+    this.setState({ sel: { g, a: Math.min(this.wd.i, i), b: Math.max(this.wd.i, i) } });
+  }
+  addMark(t) {
+    const s = this.state;
+    if (!s.sel) return;
+    this.dragged = false;
+    this.setState({ marks: s.marks.concat([Object.assign({}, s.sel, { t, n: s.note.trim().slice(0, 200) })]), sel: null, note: '' }, () => this.save());
+    this.toast(this.MIST[t][0] + ' marked');
+  }
+  dropMark(m) { this.setState({ marks: this.state.marks.filter((x) => x !== m) }, () => this.save()); }
+  seekTo(q, sec) {
+    const s = this.state, T = this.track(q);
+    if (!T) return;
+    const at = Math.max(0, Math.min(T.len - 0.5, sec)), part = T.parts.slice().reverse().find((x) => (x.off || 0) <= at), t = this.snap(part, at - (part.off || 0));
+    this.at[q] = { n: this.surahOf(q), k: part.a + part.t.indexOf(t) };
+    if (s.aQ === q && s.aPlay) this.playAt(part, t); else this.setState({ aT: s.aT });
+  }
+  seekQ(q, v) { const T = this.track(q); if (T) this.seekTo(q, v / 1000 * T.len); }
+  kTo(n) {
+    const s = this.state, t = Math.max(0, Math.min(113, n));
+    const playing = s.aQ === 'khatm' && s.aPlay;
+    this.at.khatm = null; // always from the start of the surah
+    this.setState({ kTrack: t, kPrev: s.kTrack, cw: s.cw + 1 }, () => { if (playing) this.startQ('khatm'); });
+  }
+  kPrevTr() {
+    const s = this.state;
+    if (this.keptAt('khatm') > 1) { this.seekTo('khatm', 0); return; }
+    this.kTo(s.kTrack - 1);
+  }
+  // start and end of the current ayah inside its part
+  seg() {
+    const T = this.track('hifz'), k = this.state.hAyah;
+    if (!T) return null;
+    const part = T.parts.slice().reverse().find((x) => x.a <= k), i = k - part.a;
+    return Object.assign([part.t[i], part.t[i + 1]], { part });
+  }
+  checkSeg() {
+    const a = this.audio(), s = this.state;
+    if (!a || a.paused || this.pendingSeek != null) return;
+    if (s.aQ !== 'hifz') {
+      const q = s.aQ, x = this.partAt(), n = this.surahOf(q);
+      if (!x) return;
+      if (s.pend && a.currentTime >= this.pendAt - 0.04) {
+        const nk = x.a + x.t.indexOf(this.pendAt);
+        this.at[q] = nk <= this.SURAHS[n - 1][2] ? { n, k: nk } : null;
+        a.pause();
+        return;
+      }
+      const k = x.a + x.t.indexOf(this.snap(x, a.currentTime)), moved = this.keptAt(q) !== k;
+      this.at[q] = { n, k };
+      if (s.recNext && moved && !s.pend) this.setState({ rec: s.recNext, recNext: '' }, () => this.startQ(q));
+      return;
+    }
+    const g = this.seg();
+    if (!g) return;
+    if (a.currentTime >= g[1] - 0.04) { this.ayahEnd(); return; }
+    const id = this.gi(s.hSurah, s.hAyah), t = this.track('hifz').by === 'Muhammad Ayyub' ? 0 : this.WT && this.WT[id - 1];
+    let k = -1;
+    if (t) { const at = (a.currentTime - g[0]) * 100; while (k < t.length - 1 && t[k + 1] <= at) k++; if (k < 0) k = 0; }
+    const now = k < 0 ? -1 : id * 1000 + k;
+    if (now !== s.now) this.setState({ now });
+  }
+  ayahEnd() {
+    const s = this.state, a = this.audio(), g = this.seg();
+    if (!a || !g) return;
+    const cur = this.gi(s.hSurah, s.hAyah), again = s.repN + 1 < s.rep;
+    if (s.pend || (!again && cur >= this.lastAyah())) {
+      a.pause();
+      this.stopG = cur;
+      this.setState({ repN: 0, stop: s.stop === 'pick' && !s.pend ? 'surah' : s.stop });
+      return;
+    }
+    const rec = s.recNext || s.rec;
+    if (again) { this.setState({ repN: s.repN + 1, rec, recNext: '' }, () => { if (rec !== s.rec) this.startQ('hifz'); else a.currentTime = g[0]; }); return; }
+    const nx = this.fromGi(cur + 1);
+    this.setState({ hSurah: nx[0], hAyah: nx[1], repN: 0, rec, recNext: '' }, () => { if (this.seg().part.u !== this.curU) this.startQ('hifz'); });
+  }
+  // skip buttons. While paused the word is only pointed at (cue), and Play starts from it
+  nextAyah() {
+    const s = this.state, on = s.aQ === 'hifz' && s.aPlay, g = this.gi(s.hSurah, s.hAyah) + 1;
+    if (g > 6236) { this.toast('This is the last ayah of the Quran'); return; }
+    const x = this.fromGi(g);
+    this.stopG = 0;
+    this.setState({ hSurah: x[0], hAyah: x[1], repN: 0, cue: false }, () => { if (on) this.startQ('hifz'); });
+  }
+  nextWord() {
+    const s = this.state, a = this.audio(), T = this.track('hifz'), g = this.gi(s.hSurah, s.hAyah), t = this.WT && this.WT[g - 1], on = s.aQ === 'hifz' && s.aPlay;
+    if (!T || !this.WT) { this.toast('The word timings are still loading · try again in a moment'); return; }
+    if (T.by === 'Muhammad Ayyub') { this.toast('Skipping by word works with Al-Husary only'); return; }
+    if (!t) { this.toast('This ayah has no word timings · use Next ayah'); return; }
+    const at = (on || s.cue) && Math.floor(s.now / 1000) === g ? s.now % 1000 : 0, done = !on && s.stop !== 'ayah' && this.stopG === g; // stopped at its end: every word is behind us
+    const k = done ? -1 : t.findIndex((v, i) => i > at && v > t[at]);
+    this.follow = true;
+    if (k >= 0) {
+      if (on) { const sec = this.seg()[0] + t[k] / 100 + 0.01; if (this.pendingSeek != null) this.pendingSeek = sec; else a.currentTime = sec; }
+      else this.stopG = 0;
+      this.setState({ now: g * 1000 + k, cue: !on });
+      return;
+    }
+    if (on && s.pend) { this.toast('Last word · stops when it ends'); return; } // never cut the last word short
+    this.nextAyah();
+    if (!on && g < 6236) this.setState({ now: (g + 1) * 1000, cue: true });
+  }
+  hTo(k) {
+    this.stopG = 0;
+    const s = this.state, n = this.SURAHS[s.hSurah - 1][2], k2 = Math.max(1, Math.min(n, k));
+    const playing = s.aQ === 'hifz' && s.aPlay;
+    this.setState({ hAyah: k2, repN: 0, cue: false }, () => { if (playing) this.startQ('hifz'); });
+  }
+  memoOf(n) { return this.state.hFull.indexOf(n) >= 0 ? this.SURAHS[n - 1][2] : (this.state.hPart[n] || []).length; }
+  memoCount() { let c = 0; for (let n = 1; n <= 114; n++) c += this.memoOf(n); return c; }
+  order(o) { const f = Array.from({ length: 114 }, (_, j) => j + 1); return (o || this.state.hOrder) === 'fwd' ? f : f.reverse(); }
+  firstOpen(n) {
+    const got = this.state.hPart[n] || [], c = this.SURAHS[n - 1][2];
+    if (this.state.hFull.indexOf(n) >= 0) return 1;
+    for (let k = 1; k <= c; k++) if (got.indexOf(k) < 0) return k;
+    return 1;
+  }
+  // a surah opened by hand starts at ayah 1; the app itself carries on from the first ayah not memorized yet
+  goSurah(n, k) {
+    this.stopG = 0;
+    const s = this.state, playing = s.aQ === 'hifz' && s.aPlay;
+    this.setState({ hSurah: n, hAyah: k || this.firstOpen(n), repN: 0, cue: false, hList: false, hHide: false }, () => { if (playing) this.startQ('hifz'); });
+  }
+  stepSurah(d) {
+    const o = this.order(), i = o.indexOf(this.state.hSurah);
+    this.goSurah(o[Math.max(0, Math.min(113, i + d))], 1);
+  }
+  setOrder(o) {
+    if (o === this.state.hOrder) return;
+    const next = this.order(o).find((n) => this.state.hFull.indexOf(n) < 0) || (o === 'fwd' ? 1 : 114);
+    this.setState({ hOrder: o });
+    this.goSurah(next);
+    this.toast((o === 'fwd' ? 'Plan: from Al-Baqarah forward' : 'Plan: from An-Nas upward') + ' · next ' + this.SURAHS[next - 1][0]);
+  }
+  goQ(q) { const n = this.nextR; if (q === 'rev' && n) this.setState({ rTrack: n }, () => this.startQ(q)); else this.startQ(q); }
+  playRev(n) {
+    const S = this.state;
+    if (!S.aPlay || !S.aQ) { this.setState({ rTrack: n }, () => this.startQ('rev')); return; }
+    if (S.aQ === 'rev' && S.rTrack === n) return; // already playing
+    this.nextQ = 'rev'; this.nextR = n;
+    if (!S.pend) this.askStop();
+    this.toast('Starts when this ayah ends');
+  }
+  switchQ() { const q = this.nextQ; this.nextQ = ''; this.at[this.state.aQ] = null; this.setState({ rec: this.state.recNext || this.state.rec, recNext: '' }, () => this.goQ(q)); }
+  onEnded() {
+    const s = this.state, T = this.track(s.aQ), nx = T && T.parts[T.parts.findIndex((x) => x.u === this.curU) + 1];
+    if (s.recNext) this.setState({ rec: s.recNext, recNext: '' });
+    if (nx) { this.at[s.aQ] = { n: this.surahOf(s.aQ), k: nx.a }; this.startQ(s.aQ); return; }
+    this.at[s.aQ] = null;
+    if (s.aQ === 'khatm' && s.kTrack < 113) { this.kTo(s.kTrack + 1); this.setState({}, () => this.startQ('khatm')); return; }
+    this.setState({ aPlay: false });
+  }
+  playerVals(q, total) {
+    const s = this.state, mine = s.aQ === q, T = this.track(q), x = mine && this.partAt(), z = (n) => String(n).padStart(2, '0');
+    const fmt = (t) => (t >= 3600 ? Math.floor(t / 3600) + ':' + z(Math.floor(t % 3600 / 60)) : Math.floor(t / 60)) + ':' + z(Math.floor(t % 60));
+    const playing = mine && s.aPlay, k = this.keptAt(q), y = T && q !== 'hifz' && k > 1 && this.partOf(T, k);
+    const pos = playing && x ? (x.off || 0) + s.aT : y ? (y.off || 0) + y.t[k - y.a] : 0, frac = T ? Math.min(1, pos / T.len) : 0;
+    return {
+      playing, paused: !playing, eq: 'hv-eq' + (playing ? '' : ' paused'),
+      by: T ? T.by : s.hFail ? 'Audio couldn’t load' : 'Loading…',
+      time: !T ? '–:––' : playing && s.pend ? 'Stopping…' : pos ? fmt(pos) + ' / ' + fmt(T.len) : total || fmt(T.len),
+      pct: (frac * 100).toFixed(1) + '%', pos: Math.round(frac * 1000),
+      label: !playing ? 'Play recitation' : s.pend ? 'Keep playing' : 'Stop after this ayah',
+      toggle: () => this.toggleQ(q), seek: (e) => this.seekQ(q, +e.target.value)
+    };
+  }
+  // C(g): how much of the Quran comes before ayah g, in ayahs or in letters
+  before(U) {
+    if (!U && !this.cum) { this.cum = [0]; this.Q.forEach((S) => S.forEach((x) => this.cum.push(this.cum[this.cum.length - 1] + x.length))); }
+    return (g) => (U ? g - 1 : this.cum[g - 1]);
+  }
+  // the same place in the khatm, counted from its own surah
+  placeAt(g, U) {
+    const n = this.fromGi(g)[0], C = this.before(U), a0 = C(this.gi(n, 1));
+    return { rSurah: n, rRead: (C(g) - a0) / (C(6237) - a0) };
+  }
+  // today's khatm reading: first and last ayah (1 to 6236), and the share of the reading done once it is read
+  portion() {
+    const s = this.state, U = s.unit === 'ayahs', v = s.vals[0], key = [s.rSurah, s.rRead, U, v, !!this.Q].join();
+    if (this.pKey === key) return this.pVal;
+    if (!U && !this.Q) return null;
+    const C = this.before(U), a0 = this.gi(s.rSurah, 1), all = C(6237) - C(a0), from = C(a0) + s.rRead * all;
+    let a = a0;
+    while (a < 6237 && (C(a) + C(a + 1)) / 2 < from) a++;
+    let z = a;
+    const want = U ? v : v / 604 * C(6237);
+    while (z < 6236 && C(z + 1) - C(a) < want) z++;
+    this.pKey = key;
+    return (this.pVal = { a, z, over: a > 6236, to: (C(z + 1) - C(a0)) / all });
+  }
+  yest() { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1).toDateString(); }
+  markWird() {
+    const s = this.state, day = new Date().toDateString(), p = this.portion();
+    if (s.sDay === day && s.rUndo) { this.setState(Object.assign({ rUndo: null, kTrack: s.rUndo.rTr, points: Math.max(0, s.points - 50) }, s.rUndo.old), () => this.save()); this.toast('Taken back'); return; }
+    if (s.sDay === day) { this.toast('Today’s wird is already done'); return; }
+    if (!p) { this.toast('The Quran text is still loading'); return; }
+    if (p.over) { this.setReading(1); this.toast('Started again from Al-Fatihah'); return; }
+    const old = { rRead: s.rRead, streak: s.streak, sDay: s.sDay }, streak = (s.sDay === this.yest() ? s.streak : 0) + 1;
+    this.setState({ rRead: p.to, points: s.points + 50, streak, sDay: day, pw: s.pw + 1, rUndo: { old, rTr: s.kTrack } }, () => {
+      const nx = p.z < 6236 ? this.fromGi(p.z + 1)[0] - 1 : 0;
+      if (!(this.state.aQ === 'khatm' && this.state.aPlay)) this.setState({ kTrack: nx, kPrev: nx });
+      this.save();
+    });
+    this.toast(p.z === 6236 ? 'Khatm complete, alhamdulillah · +50 points' : 'Today’s wird done · +50 points · ' + streak + '-day streak');
+  }
+  revAll() {
+    const s = this.state, day = new Date().toDateString(), rLast = Object.assign({}, s.rLast), first = s.vDay !== day;
+    if (!s.rQ.length) { this.toast('Mark a surah to go over first'); return; }
+    s.rQ.forEach((n) => { rLast[n] = this.fmtD(new Date()); });
+    this.setState({ rLast, rQ: [], vDay: day, points: s.points + (first ? 50 : 0), pw: s.pw + (first ? 1 : 0) }, () => this.save());
+    this.toast('Murajaah complete' + (first ? ' · +50 points' : ''));
+  }
+  markMem() {
+    const s = this.state, n = s.hSurah, k = s.hAyah, name = this.SURAHS[n - 1][0], c = this.SURAHS[n - 1][2];
+    const got = s.hPart[n] || [];
+    if (s.hFull.indexOf(n) >= 0 || got.indexOf(k) >= 0) { if (k < c) this.hTo(k + 1); return; }
+    const hPart = Object.assign({}, s.hPart), now = got.concat([k]);
+    let hFull = s.hFull, points = s.points + 10, msg = 'Ayah ' + k + ' memorized · +10 points', hBonus = s.hBonus;
+    const hToday = s.hToday + 1;
+    if (!hBonus && hToday >= s.vals[1]) { points += 50; hBonus = true; msg = 'Today’s new ayahs done · +60 points'; }
+    if (now.length >= c) { delete hPart[n]; hFull = hFull.concat([n]); points += 100; msg = 'Surah ' + name + ' memorized · +100 points'; }
+    else hPart[n] = now;
+    this.setState({ hPart, hFull, points, hBonus, hToday, hDay: new Date().toDateString(), pw: s.pw + 1 }, () => {
+      if (now.length >= c) { const nx = this.order().find((m) => this.state.hFull.indexOf(m) < 0); if (nx) this.goSurah(nx); }
+      else this.hTo(this.firstOpen(n));
+    });
+    this.toast(msg);
+  }
+  span(a, z) { return Array.from({ length: z - a + 1 }, (_, j) => a + j); }
+  goalTab() { return { read: 0, mem: 1, rev: 3 }[this.state.goal] || 0; }
+  // reading and revision count ayahs for someone on less than a page a day
+  setUnit(unit) { [0, 3].forEach((i) => Object.assign(this.TABS[i], { unit, max: unit === 'ayahs' ? 20 : [20, 0, 0, 10][i] })); }
+  openSetup(e) {
+    const p = this.portion();
+    this.opener = e && e.currentTarget;
+    const S = this.state;
+    this.snap0 = { rSurah: S.rSurah, rRead: S.rRead, rUndo: S.rUndo, hFull: S.hFull, hPart: S.hPart, rQ: S.rQ, goal: S.goal }; // Close and Escape put this back
+    this.moved = false;
+    this.setState(Object.assign({ step: 1, first: false, amt: 0, rUndo: null }, p && !p.over ? this.placeAt(p.a, this.state.unit === 'ayahs') : {}));
+  }
+  closeSetup() { this.setState(Object.assign({ step: 0 }, this.snap0)); }
+  setReading(n) {
+    const S = this.state;
+    if (n < 1 || n > 114) return;
+    this.moved = true;
+    // the player follows once settings are accepted, and never mid-recitation
+    this.setState(Object.assign({ rSurah: n, rRead: 0, rUndo: null }, (S.step && !S.first) || (S.aQ === 'khatm' && S.aPlay) ? {} : { kTrack: n - 1, kPrev: n - 1 }));
+  }
+  setRec(rec) {
+    const s = this.state;
+    if (!s.aPlay || rec === s.rec) { this.setState({ rec, recNext: '', cue: s.cue && rec === s.rec }); return; }
+    this.setState({ recNext: rec });
+    this.toast((rec === 'ayyub' ? 'Muhammad Ayyub' : 'Al-Husary') + ' takes over after this ayah');
+  }
+  endSetup() {
+    const s = this.state, up = { step: 0, tab: this.goalTab(), win: this.goalTab(), swN: s.swN + 1 };
+    if (s.amt) {
+      up.unit = s.amt === 10 ? 'pages' : 'ayahs';
+      const p = this.portion();
+      if (up.unit !== s.unit && p && !p.over && this.Q) Object.assign(up, this.placeAt(p.a, up.unit === 'ayahs'));
+      this.setUnit(up.unit);
+      const n = s.amt === 10 ? 1 : s.amt;
+      up.vals = [n, s.amt, s.vals[2], n];
+    }
+    if (this.moved && !(s.aQ === 'khatm' && s.aPlay)) up.kTrack = up.kPrev = s.rSurah - 1;
+    this.setState(up, () => {
+      // the first target is the finish date at the chosen pace
+      [0, 1].forEach((i) => { this.TABS[i].target = this.finishOf(i, this.state.vals[i]); });
+      this.TABS[3].target = new Date(2100, 0, 1); // shortcut: revision has no deadline, add a question if one is wanted
+      this.goSurah(this.order().find((n) => this.state.hFull.indexOf(n) < 0) || 114);
+      this.save();
+      this.measure();
+      this.tween('dialT', this.tOf(0, this.state.vals), 900, 0);
+    });
+  }
+  // the person's own choices, kept in this browser only
+  kept() { const s = this.state; return JSON.stringify({ hFull: s.hFull, hPart: s.hPart, hOrder: s.hOrder, rQ: s.rQ, rLast: s.rLast, goal: s.goal, rSurah: s.rSurah, rRead: s.rRead, unit: s.unit, vals: s.vals, due: this.TABS.map((t) => (t ? +t.target : 0)), points: s.points, streak: s.streak, sDay: s.sDay, rec: s.recNext || s.rec, power: s.power, vDay: s.vDay, hDay: s.hDay, hToday: s.hToday, hBonus: s.hBonus, bg: s.bg, fsV: s.fsV, bright: s.introDone ? Math.round(s.bright) : this.b0, bgB: s.bgB, speed: s.speed, tj: s.tj, marks: s.marks }); }
+  save() {
+    const now = this.kept();
+    if (this.state.step && this.state.first) {
+      const s = this.state;
+      try { localStorage.setItem('wird-setup', JSON.stringify({ step: s.step, rSurah: s.rSurah, hFull: s.hFull, goal: s.goal, amt: s.amt })); } catch (e) { /* storage blocked */ }
+    }
+    if (now === this.saved || this.state.step) return; // the plan itself is saved once setup is finished
+    this.saved = now;
+    try { localStorage.setItem('wird-hifz', now); } catch (e) { /* storage blocked: choices last until the page closes */ }
+  }
+  load() {
+    this.saved = this.kept();
+    try { const p = localStorage.getItem('wird-bg'); if (/^data:image\/jpeg;base64,/.test(p)) this.state.pic = p; } catch (e) { /* storage blocked */ }
+    try {
+      const d = JSON.parse(localStorage.getItem('wird-hifz')), num = (x) => Number.isFinite(x) && x >= 0, ok = (a) => Array.isArray(a) && a.every((n) => this.SURAHS[n - 1]);
+      if (d && !Array.isArray(d.due)) d.due = this.TABS.map((t) => (t ? +t.target : 0)); // saved before finish dates were kept
+      if (!d) this.draft(ok);
+      if (!d || !ok(d.hFull) || !ok(d.rQ) || !d.hPart || !d.rLast || !ok([d.rSurah]) || !Array.isArray(d.vals) || !d.vals.every((v) => num(v) && v > 0) || ![d.rRead, d.points, d.streak].concat(d.due).every(num)) return;
+      Object.assign(this.state, { hFull: d.hFull, hPart: d.hPart, hOrder: d.hOrder === 'fwd' ? 'fwd' : 'rev', rQ: d.rQ, rLast: d.rLast });
+      this.state.hSurah = this.order().find((n) => d.hFull.indexOf(n) < 0) || 114;
+      this.state.hAyah = this.firstOpen(this.state.hSurah);
+      this.setUnit(d.unit);
+      this.TABS.forEach((t, i) => { if (i !== 2) t.target = new Date(d.due[i]); });
+      const now = new Date(), read = d.sDay === now.toDateString();
+      Object.assign(this.state, { step: 0, goal: d.goal, rSurah: d.rSurah, rRead: d.rRead, unit: d.unit, vals: d.vals, points: d.points, sDay: d.sDay,
+        streak: read || d.sDay === this.yest() ? d.streak : 0 });
+      if (Array.isArray(d.power) && d.power.length === 4) this.state.power = d.power.map(Boolean);
+      if (d.hDay === new Date().toDateString() && num(d.hToday)) Object.assign(this.state, { hDay: d.hDay, hToday: d.hToday, hBonus: d.hBonus === true });
+      if (typeof d.vDay === 'string') this.state.vDay = d.vDay;
+      this.state.rec = d.rec === 'ayyub' ? 'ayyub' : 'husary';
+      if (num(d.bright) && d.bright <= 100 && num(d.bgB) && d.bgB <= 100) { this.b0 = d.bright; this.state.bgB = d.speed === undefined && d.bgB === 45 ? 75 : d.bgB; } // 45 was the old, darker default
+      if (Array.isArray(d.marks)) this.state.marks = d.marks.filter((m) => m && this.MIST[m.t] && Number.isInteger(m.g) && m.g > 0 && m.g < 6237 && Number.isInteger(m.a) && Number.isInteger(m.b) && m.a >= 0 && m.a <= m.b && typeof m.n === 'string');
+      if (['ayah', 'half', 'full'].indexOf(d.fsV) >= 0) this.state.fsV = d.fsV;
+      if (this.PHOTO[d.bg] || (d.bg === 'own' && this.state.pic)) this.state.bg = d.bg;
+      if ([1, 0.75, 0.5].indexOf(d.speed) >= 0) this.state.speed = d.speed;
+      this.state.tj = d.tj === true;
+      this.state.kTrack = this.state.kPrev = d.rSurah - 1;
+      this.state.tab = this.state.win = this.goalTab();
+      if (d.rQ.length) this.state.rTrack = d.rQ[0];
+      this.saved = this.kept();
+    } catch (e) { /* nothing usable saved: ask the setup questions */ }
+  }
+  // setup answers so far, so a reload carries on from the same question
+  draft(ok) {
+    const d = JSON.parse(localStorage.getItem('wird-setup'));
+    if (!d || !ok(d.hFull) || !ok([d.rSurah]) || ['read', 'mem', 'rev'].indexOf(d.goal) < 0 || [1, 2, 3, 4].indexOf(d.step) < 0 || !Number.isInteger(d.amt) || d.amt < 1 || d.amt > 10) return;
+    Object.assign(this.state, { step: d.step, rSurah: d.rSurah, hFull: d.hFull, goal: d.goal, amt: d.amt, kTrack: d.rSurah - 1, kPrev: d.rSurah - 1 });
+  }
+  // share of the 604-page mushaf, by letters once the text has loaded, by ayahs until then
+  pagesOf(ns) {
+    const size = (n) => (this.Q ? this.Q[n - 1].join('').length : this.SURAHS[n - 1][2]);
+    if (!this.qSize || this.qSize.q !== this.Q) this.qSize = { q: this.Q, all: this.SURAHS.reduce((t, _, j) => t + size(j + 1), 0) };
+    return ns.reduce((t, n) => t + size(n), 0) / this.qSize.all * 604;
+  }
+  sizeOf(ns, unit) { return (unit || this.state.unit) === 'ayahs' ? ns.reduce((t, n) => t + this.SURAHS[n - 1][2], 0) : this.pagesOf(ns); }
+  setHave(ns, on) {
+    const s = this.state, hPart = Object.assign({}, s.hPart), rest = s.hFull.filter((n) => ns.indexOf(n) < 0);
+    if (on) ns.forEach((n) => delete hPart[n]);
+    this.setState({ hPart, hFull: on ? rest.concat(ns) : rest, rQ: on ? s.rQ : s.rQ.filter((n) => ns.indexOf(n) < 0) });
+  }
+  setGo(ns, on) {
+    const rest = this.state.rQ.filter((n) => ns.indexOf(n) < 0);
+    this.setState({ rQ: on ? rest.concat(ns) : rest });
+  }
+  revDone(n) {
+    this.setGo([n], false);
+    this.setState({ rLast: Object.assign({}, this.state.rLast, { [n]: this.fmtD(new Date()) }) });
+    this.toast(this.SURAHS[n - 1][0] + ' revised');
+  }
+  tick() {
+    const s = this.state, d = new Date(), z = (n) => String(n).padStart(2, '0');
+    const up = { clock: z(d.getHours()) + ':' + z(d.getMinutes()) + ':' + z(d.getSeconds()) };
+    const day = d.toDateString();
+    if (s.streak && s.sDay !== day && s.sDay !== this.yest()) up.streak = 0;
+    if (s.hDay && s.hDay !== day) Object.assign(up, { hToday: 0, hBonus: false, hDay: '' });
+    this.setState(up);
+    this.save();
+  }
+  renderVals() {
+    const s = this.state, v = s.vals[0], on = s.power[0], t = Math.max(0, Math.min(1, s.dialT));
+    const rad = (deg) => deg * Math.PI / 180;
+    const pt = (r, deg) => (130 + r * Math.sin(rad(deg))).toFixed(1) + ' ' + (130 - r * Math.cos(rad(deg))).toFixed(1);
+    let tickLit = '', tickDim = '';
+    for (let k = 0; k <= 30; k++) {
+      const deg = -135 + 9 * k, seg = 'M' + pt(84, deg) + 'L' + pt(k % 5 ? 79 : 72, deg);
+      if (on && k / 30 <= t + 0.0001) tickLit += seg; else tickDim += seg;
+    }
+    const kd = -135 + 270 * t, k = this.pace(0);
+    const par = (n, a, b) => (n === 0 ? '' : n % 2 ? a : b);
+    const dl = (i) => (s.swN === 0 ? 1000 + i * 80 : 160 + i * 70) + 'ms';
+    const b = Math.round(s.bright);
+    const kpv = this.playerVals('khatm'), cover = (j) => ({ title: 'Surah ' + this.SURAHS[j][0], ar: this.SURAHS[j][1], by: kpv.by, bg: this.COVERS[j % 3] }), K = cover(s.kTrack), KP = cover(s.kPrev);
+    const kp = Object.assign(kpv, {
+      cur: K, prev: KP, covCls: 'hv-cv ' + par(s.cw, 'wA', 'wB'), roll: 'hv-st ' + par(s.cw, 'rollA', 'rollB'),
+      prevTr: () => this.kPrevTr(), nextTr: () => this.kTo(s.kTrack + 1)
+    });
+    // hifz window
+    const N = s.hSurah, SM = this.SURAHS[N - 1], cnt = SM[2], hidden = s.hHide, fwd = s.hOrder === 'fwd';
+    const raw = this.Q ? this.Q[N - 1][s.hAyah - 1] : null;
+    const txt = raw ? raw + this.mark(s.hAyah) : s.qFail ? 'The Quran text couldn’t load. Check your connection and reopen this page.' : 'Loading the text…', L = txt.length;
+    const tsz = L <= 80 ? '' : L <= 180 ? ' l2' : L <= 380 ? ' l3' : ' l4';
+    const got = s.hFull.indexOf(N) >= 0 ? null : s.hPart[N] || [], isDone = (k) => !got || got.indexOf(k) >= 0, memoN = this.memoOf(N);
+    const memo = this.memoCount(), ord = this.order(), pos = ord.indexOf(N);
+    const pace = s.vals[1], remN = cnt - memoN, mDay = new Date(); mDay.setHours(0, 0, 0, 0); mDay.setDate(mDay.getDate() + Math.ceil(remN / pace));
+    const hz = {
+      ayah: s.hAyah, count: cnt, name: SM[0], ar: SM[1], textCls: 'hz-ayah' + tsz + (hidden ? ' hid' : ''), hidden,
+      hiddenS: hidden ? 'true' : 'false', hideCls: 'hv-pill' + (hidden ? ' on' : ''), hideLabel: hidden ? 'Show text' : 'Hide text',
+      toggleHide: () => this.setState({ hHide: !s.hHide }), prev: () => this.hTo(s.hAyah - 1),
+      prevSurah: () => this.stepSurah(-1), nextSurah: () => this.stepSurah(1),
+      listOpen: s.hList ? 'true' : 'false', listOpenB: s.hList, toggleList: () => this.setState({ hList: !s.hList }),
+      orderTxt: fwd ? 'From Al-Baqarah forward' : 'From An-Nas upward',
+      list: ord.map((m) => {
+        const S = this.SURAHS[m - 1], full = s.hFull.indexOf(m) >= 0, part = (s.hPart[m] || []).length;
+        return { n: m, name: S[0], ar: S[1], cur: m === N ? 'true' : 'false', cls: 'hz-li' + (m === N ? ' cur' : '') + (full ? ' done' : ''),
+          meta: S[2] + ' ayahs' + (full ? ' · memorized' : part ? ' · ' + part + ' memorized' : ''), pick: () => this.goSurah(m, 1) };
+      }),
+      useDots: cnt <= 44, useSlider: cnt > 44,
+      dots: cnt <= 44 ? Array.from({ length: cnt }, (_, j) => {
+        const k = j + 1, done = isDone(k), cur = k === s.hAyah;
+        return { n: k, cls: 'hz-d' + (cur ? ' cur' : done ? ' done' : ''), cur: cur ? 'true' : 'false', aria: 'Ayah ' + k + (done ? ', memorized' : ''), pick: () => this.hTo(k) };
+      }) : [],
+      seekAyah: (e) => this.hTo(+e.target.value), surahW: (memoN / cnt * 100).toFixed(1) + '%', surahMemo: memoN + ' of ' + cnt + ' memorized',
+      mark: () => this.markMem(), markLabel: isDone(s.hAyah) ? 'Memorized · next' : 'Mark memorized',
+      memo: memo.toLocaleString('en-US'), pctTxt: (memo / 6236 * 100).toFixed(memo / 6236 < 0.1 ? 1 : 0) + '%', pctW: (memo / 6236 * 100).toFixed(2) + '%',
+      fwdCls: 'hv-pill' + (fwd ? ' on' : ''), fwdOn: fwd ? 'true' : 'false', setFwd: () => this.setOrder('fwd'),
+      revCls: 'hv-pill' + (fwd ? '' : ' on'), revOn: fwd ? 'false' : 'true', setRev: () => this.setOrder('rev'),
+      upNext: ord.slice(pos + 1).filter((m) => s.hFull.indexOf(m) < 0).slice(0, 2).map((m) => ({ name: this.SURAHS[m - 1][0], meta: this.SURAHS[m - 1][2] + ' ayahs', pick: () => this.goSurah(m, 1) })),
+      milestone: remN <= 0 ? SM[0] + ' memorized' : SM[0] + ' done by ' + this.fmtD(mDay, mDay.getFullYear() !== new Date().getFullYear())
+    };
+    const g = s.aQ === 'hifz' ? this.seg() : null;
+    const hp = Object.assign(this.playerVals('hifz', 'ayah ' + s.hAyah), g ? { pct: Math.max(0, Math.min(100, (s.aT - g[0]) / (g[1] - g[0]) * 100)).toFixed(1) + '%', time: s.pend ? 'Stopping…' : 'ayah ' + s.hAyah + ' of ' + cnt } : {}, {
+      repTxt: (s.aQ === 'hifz' ? s.repN + 1 : 1) + ' of ' + s.rep,
+      reps: [1, 3, 5, 10].map((n) => ({ label: n + '×', on: s.rep === n ? 'true' : 'false', cls: 'hv-pill' + (s.rep === n ? ' on' : ''), pick: () => this.setState({ rep: n, repN: 0 }) }))
+    });
+    // full screen reader
+    const ch = s.fs ? this.chunk(s.fsV) : [1, 0], here = this.gi(N, s.hAyah), till = this.lastAyah(), tx = this.fromGi(till);
+    const chip = (on, label, pick) => ({ label, pick, on: on ? 'true' : 'false', cls: 'hv-pill' + (on ? ' on' : '') });
+    const stopTo = (label, v) => chip(s.stop === v && !s.picking, label, () => this.setState({ stop: v, picking: false }));
+    let pn = this.PG.length; while (this.PG[pn - 1] > here) pn--;
+    const move = (d) => { const c = this.chunk(s.fsV); this.goGi(d > 0 ? c[1] + 1 : this.chunk(s.fsV, Math.max(1, c[0] - 1))[0]); };
+    const wordsOf = (i) => { const x = this.fromGi(i); return this.Q[x[0] - 1][x[1] - 1].split(' '); };
+    const words = (i, x) => {
+      const ms = s.marks.filter((m) => m.g === i), tj = s.tj && this.TT ? this.segs(i) : null;
+      return wordsOf(i).map((w, k) => {
+        const m = ms.filter((y) => k >= y.a && k <= y.b).pop(), on = s.sel && s.sel.g === i && k >= s.sel.a && k <= s.sel.b;
+        const lit = (s.cue || (s.aQ === 'hifz' && s.aPlay)) && s.now === i * 1000 + k ? ' now' : '';
+        return { segs: tj ? tj[k].map((z, y, all) => ({ t: z[1] + (y === all.length - 1 ? ' ' : ''), cls: z[0] === '.' ? '' : 'tj', c: z[0] === '.' ? 'transparent' : this.TJ[this.TJR[z[0]]][1] })) : [{ t: w + ' ', cls: '', c: 'transparent' }],
+          hc: 'hz-w' + lit, cls: 'fs-w1' + lit + (m ? ' mk' : '') + (on ? ' sel' : ''), c: m ? this.MIST[m.t][1] : 'transparent', tip: m ? this.MIST[m.t][0] + (m.n ? ': ' + m.n : '') : '',
+          role: s.teach ? 'button' : 'presentation', tab: s.teach ? '0' : '-1', on: on ? 'true' : 'false',
+          tap: () => { if (s.teach) this.tapWord(i, k); }, drag: (e) => { if (s.teach) this.dragWord(e, i, k); }, key: (e) => { if (s.teach && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.tapWord(i, k); } } };
+      }).concat([{ segs: [{ t: this.mark(x[1]).trim() + ' ', cls: '', c: 'transparent' }], hc: 'fs-n', cls: 'fs-n', c: 'transparent', tip: '', role: 'presentation', tab: '-1', on: 'false', tap: () => {}, drag: () => {}, key: () => {} }]);
+    };
+    hz.words = this.Q ? words(here, [N, s.hAyah]) : [{ hc: '', segs: [{ t: txt, cls: '', c: 'transparent' }] }];
+    const markRow = (m) => { const x = this.fromGi(m.g); return { ar: wordsOf(m.g).slice(m.a, m.b + 1).join(' '), type: this.MIST[m.t][0], c: this.MIST[m.t][1], where: x[0] + ':' + x[1] + (m.n ? ' · ' + m.n : ''), drop: () => this.dropMark(m), aria: 'Remove ' + this.MIST[m.t][0] + ' at ' + x[0] + ':' + x[1] }; };
+    const sel = s.fs && s.sel && s.sel.g >= ch[0] && s.sel.g <= ch[1] ? s.sel : null; // a selection on another page is not asked about
+    const near = !s.fs || !this.Q ? [] : s.marks.filter((m) => (sel ? m.g === sel.g && m.a <= sel.b && m.b >= sel.a : m.g >= ch[0] && m.g <= ch[1]));
+    const tc = {
+      open: s.teach, on: s.teach ? 'true' : 'false', cls: 'hv-pill' + (s.teach ? ' on' : ''), toggle: () => this.setState({ teach: !s.teach, sel: null, note: '', fsOpt: false, picking: false }),
+      has: !!sel && !this.wd, none: (!sel || !!this.wd) && !near.length, hint: sel ? 'What was the mistake?' : near.length ? near.length + (near.length === 1 ? ' mistake' : ' mistakes') + ' marked here' : 'Mark a mistake',
+      help: 'Tap the word. To mark more than one, tap the last word too.', ar: sel && this.Q ? wordsOf(sel.g).slice(sel.a, sel.b + 1).join(' ') : '',
+      types: Object.keys(this.MIST).map((t) => ({ label: this.MIST[t][0], c: this.MIST[t][1], pick: () => this.addMark(t) })),
+      note: s.note, setNote: (e) => this.setState({ note: e.target.value }), clear: () => this.setState({ sel: null, note: '' }), rows: near.map(markRow)
+    };
+    const used = !s.tj || !this.TT || !s.fs ? [] : this.span(ch[0], ch[1]).reduce((o, i) => { this.segs(i).forEach((w) => w.forEach((z) => { if (z[0] !== '.') o[this.TJR[z[0]]] = 1; })); return o; }, {});
+    const sp = { label: s.speed === 1 ? '1×' : s.speed + '×', aria: 'Speed ' + s.speed + ' times. Press to change', cls: 'hv-pill sp' + (s.speed === 1 ? '' : ' on'), cyc: () => this.setSpeed() };
+    const rd = {
+      tj: s.tj, tjS: s.tj ? 'true' : 'false', tjCls: 'hv-pill' + (s.tj ? ' on' : ''), tjT: () => { if (!s.tj) this.loadTj(); this.setState({ tj: !s.tj }, () => this.save()); },
+      rules: Object.keys(this.TJ).filter((k) => used[k]).map((k) => ({ label: this.TJ[k][0], c: this.TJ[k][1] })),
+      open: s.fs, show: (e) => { this.opener = e && e.currentTarget; this.setState({ fs: true, hList: false, hHide: false }); }, close: () => this.closeRead(),
+      name: SM[0], where: 'Page ' + pn + ' · ayah ' + s.hAyah + ' of ' + cnt, wait: !this.Q, waitTxt: txt,
+      body: 'fs-t v-' + s.fsV + (s.picking ? ' picking' : '') + (s.teach ? ' teach' : ''),
+      views: [['ayah', 'Ayah'], ['half', 'Half page'], ['full', 'Full page']].map((v) => chip(s.fsV === v[0], v[1], () => this.setState({ fsV: v[0] }))),
+      ayahs: !this.Q ? [] : this.span(ch[0], ch[1]).map((i) => {
+        const x = this.fromGi(i), first = x[1] === 1 && s.fsV !== 'ayah';
+        return { head: first, title: 'سورة ' + this.SURAHS[x[0] - 1][1], bas: first && x[0] !== 1 && x[0] !== 9, basT: this.Q[0][0], words: words(i, x),
+          cls: 'fs-a' + (i === here ? ' cur' : '') + (i === till && s.stop !== 'go' ? ' end' : ''), role: s.teach ? 'group' : 'button', tab: s.teach ? '-1' : '0', aria: this.SURAHS[x[0] - 1][0] + ' ayah ' + x[1], cur: i === here ? 'true' : 'false',
+          pick: () => { if (!s.teach) this.tapAyah(i); }, key: (e) => { if (!s.teach && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.tapAyah(i); } } };
+      }),
+      prev: () => move(-1), next: () => move(1), unit: s.fsV === 'ayah' ? 'ayah' : s.fsV === 'half' ? 'half page' : 'page',
+      opt: s.fsOpt, optS: s.fsOpt ? 'true' : 'false', optT: () => this.setState({ fsOpt: !s.fsOpt, picking: false, teach: false, sel: null }),
+      sum: s.pend ? 'Stopping after this ayah' : s.picking ? 'Tap the ayah to stop after' : (s.rep > 1 ? 'Each ayah ' + s.rep + '× · ' : '') + (s.stop === 'go' ? 'Plays on to the end of An-Nas' : 'Stops after ' + this.SURAHS[tx[0] - 1][0] + ' ' + tx[1]),
+      stops: [stopTo('This ayah', 'ayah'), stopTo(s.fsV === 'half' ? 'This half page' : 'This page', 'page'), stopTo('This surah', 'surah'), stopTo('Keep going', 'go'),
+        chip(s.picking || s.stop === 'pick', s.stop === 'pick' && !s.picking ? tx[0] + ':' + tx[1] : 'Choose an ayah', () => this.setState({ picking: true, fsOpt: false }))]
+    };
+    const today = Math.min(s.hToday, s.vals[1]);
+    const hzT = {
+      done: today, goal: s.vals[1], w: Math.min(100, today / s.vals[1] * 100) + '%',
+      sub: today >= s.vals[1] ? 'Done for today · +50 points earned' : s.vals[1] - today + ' to go today'
+    };
+    // revision window
+    const have = s.rHave, mine = ord.filter((n) => s.hFull.indexOf(n) >= 0);
+    const span = this.span;
+    const bulk = (label, ns, list, set) => { const all = ns.length > 0 && ns.every((n) => list.indexOf(n) >= 0); return { label, on: all ? 'true' : 'false', cls: 'hv-pill' + (all ? ' on' : ''), toggle: () => set(ns, !all) }; };
+    const setHave = (ns, on) => this.setHave(ns, on), setGo = (ns, on) => this.setGo(ns, on);
+    const hr = {
+      title: have ? 'What I have' : 'What to go over',
+      sub: have ? mine.length + ' of 114 surahs memorized' : s.rQ.length + ' marked, of the ' + mine.length + ' you have',
+      goCls: 'hv-pill' + (have ? '' : ' on'), goOn: have ? 'false' : 'true', setGo: () => this.setState({ rHave: false }),
+      haveCls: 'hv-pill' + (have ? ' on' : ''), haveOn: have ? 'true' : 'false', setHave: () => this.setState({ rHave: true }),
+      bulk: have ? [bulk('Juz 29', span(67, 77), s.hFull, setHave), bulk('Juz Amma', span(78, 114), s.hFull, setHave)] : mine.length ? [bulk('All', mine, s.rQ, setGo)] : [],
+      none: !have && !mine.length,
+      rows: (have ? ord : mine).map((n) => {
+        const S = this.SURAHS[n - 1], on = (have ? s.hFull : s.rQ).indexOf(n) >= 0;
+        return { name: n + '. ' + S[0], ar: S[1], meta: S[2] + ' ayahs' + (have ? '' : ' · ' + (s.rLast[n] ? 'last revised ' + s.rLast[n] : 'not revised yet')),
+          on: on ? 'true' : 'false', btn: 'hv-pill' + (on ? ' on' : ''), btnTxt: have ? (on ? '✓ Have it' : 'Add') : on ? '✓ Marked' : 'Go over',
+          aria: (have ? 'I have ' : 'Go over ') + S[0], toggle: () => (have ? setHave : setGo)([n], !on) };
+      }),
+      count: s.rQ.length, qNone: !s.rQ.length,
+      queue: s.rQ.map((n) => {
+        const S = this.SURAHS[n - 1];
+        return { name: S[0], ar: S[1], playAria: 'Play Surah ' + S[0], play: () => this.playRev(n), doneAria: 'Mark ' + S[0] + ' revised', done: () => this.revDone(n) };
+      }),
+      finish: s.rQ.length ? this.leftOf(3) + ' ' + this.un(3, this.leftOf(3)) + ' to go over · done ' + this.fmtD(this.finishOf(3, s.vals[3])) : 'Mark surahs to see when you’ll finish'
+    };
+    // setup questions
+    const RS = this.SURAHS[s.rSurah - 1], days = (ns) => Math.ceil(s.amt === 10 ? this.pagesOf(ns) : this.sizeOf(ns, 'ayahs') / s.amt);
+    const po = this.portion(), at0 = po && !po.over ? this.fromGi(po.a) : null, at1 = at0 && this.fromGi(po.z), nm = (x) => this.SURAHS[x[0] - 1][0];
+    const poT = !po ? 'Loading…' : !at0 ? 'You’ve read the whole Quran' : nm(at0) + ' ' + at0[1] + (po.a === po.z ? '' : ' to ' + (at1[0] === at0[0] ? '' : nm(at1) + ' ') + at1[1]);
+    const hud = !this.Q || !at0 ? [{ text: s.qFail ? 'The Quran text couldn’t load.' : this.Q ? 'صدق الله العظيم' : 'Loading the text…' }] : this.span(at0[0], at1[0]).map((n) => {
+      const a = n === at0[0] ? at0[1] : 1, z = n === at1[0] ? at1[1] : this.SURAHS[n - 1][2];
+      return { head: n !== at0[0], title: 'سورة ' + this.SURAHS[n - 1][1], bas: a === 1 && n !== 1 && n !== 9, basT: this.Q[0][0], text: this.span(a, z).map((k) => this.Q[n - 1][k - 1] + this.mark(k)).join(' ') + ' ' };
+    });
+    const wDone = s.sDay === new Date().toDateString(), wPct = !po ? 0 : Math.floor((po.a - 1) / 6236 * 100);
+    const inDays = (n) => { const e = new Date(); e.setDate(e.getDate() + Math.ceil(n)); return this.fmtD(e, true); };
+    const opt = (key, v, label, sub) => ({ label, sub, on: s[key] === v ? 'true' : 'false', cls: 'su-o' + (s[key] === v ? ' on' : ''), pick: () => this.setState({ [key]: v }) });
+    const su = {
+      open: s.step > 0, step: s.step, s1: s.step === 1, s2: s.step === 2, s34: s.step > 2, canBack: s.step > 1, canClose: !s.first,
+      title: ['', 'Where are you in your reading?', 'What have you memorized?', 'What’s your main goal?', 'How much each day?'][s.step],
+      help: ['', 'Pick the surah you’re on. Starting fresh? Leave it on Al-Fatihah.', 'Tap every surah you know by heart. None yet? Just continue.', 'This opens first each time. You can still use the other pages.', 'Start small if you like. You can change this any time.'][s.step],
+      ar: RS[1], name: RS[0], meta: 'Surah ' + s.rSurah + ' · ' + RS[2] + ' ayahs', surah: s.rSurah,
+      prev: () => this.setReading(s.rSurah - 1), next: () => this.setReading(s.rSurah + 1), slide: (e) => this.setReading(+e.target.value),
+      bulk: [bulk('All of Juz Amma', span(78, 114), s.hFull, setHave), bulk('Juz 29', span(67, 77), s.hFull, setHave)],
+      haveTxt: mine.length + ' selected',
+      chips: s.step === 2 ? [1].concat(span(2, 114).reverse()).map((n) => bulk(this.SURAHS[n - 1][0], [n], s.hFull, setHave)) : [],
+      opts: s.step === 3 ? [opt('goal', 'read', 'Read the whole Quran', 'A khatm, from where you are now'), opt('goal', 'mem', 'Memorize', 'New ayahs, with each one repeated'), opt('goal', 'rev', 'Keep what I have', 'Go over the surahs you’ve memorized')]
+        : [opt('amt', 1, '1 ayah', 'A tiny daily habit'), opt('amt', 3, '3 ayahs', 'A few minutes'), opt('amt', 5, '5 ayahs', 'About half a page'), opt('amt', 10, '1 page', 'About 10 ayahs')],
+      preview: s.step !== 4 ? '' : !s.amt ? 'Keeping your current pace.' : s.goal === 'read' ? 'You’d finish around ' + inDays(days(span(s.rSurah, 114))) + '.'
+        : s.goal === 'mem' ? 'You’d memorize the rest by about ' + inDays((6236 - this.memoCount()) / s.amt) + '.'
+        : mine.length ? 'You’d go over all you have in about ' + days(mine) + (days(mine) === 1 ? ' day.' : ' days.') : 'Add what you’ve memorized in question 2 to revise it.',
+      back: () => this.setState({ step: s.step - 1 }, () => this.save()), close: () => this.closeSetup(),
+      go: () => (s.step < 4 ? this.setState({ step: s.step + 1 }, () => this.save()) : this.endSetup()), goLabel: s.step < 4 ? 'Continue' : 'Start'
+    };
+    const rS = this.SURAHS[s.rTrack - 1], rv = Object.assign(this.playerVals('rev'), { bg: this.COVERS[1], ar: rS[1], title: 'Surah ' + rS[0] });
+    const ph = s.bg === 'own' ? { src: s.pic, pos: '50% 50%' } : this.PHOTO[s.bg], pick = (key, v, label, sub, extra) => Object.assign({ label, sub, on: (key === 'rec' && s.recNext || s[key]) === v ? 'true' : 'false', cls: 'su-o' + ((key === 'rec' && s.recNext || s[key]) === v ? ' on' : ''), pick: () => (key === 'rec' ? this.setRec(v) : this.setState({ bg: v })) }, extra);
+    const lk = {
+      open: s.look && !s.step, show: (e) => { this.opener = e && e.currentTarget; this.setState({ look: true }); }, close: () => { this.setState({ look: false }); this.save(); },
+      photo: !!ph, src: ph ? ph.src : '', pos: ph ? ph.pos : '', by: ph && ph.by ? 'Photo: ' + ph.by + ' on Unsplash' : '', credit: !!(ph && ph.by), at: ph ? ph.at : '',
+      own: !!s.pic, add: s.pic ? 'Change picture' : 'Choose a picture', file: (e) => { const f = e.target.files[0]; e.target.value = ''; if (f) this.usePic(f); }, drop: () => this.dropPic(),
+      bgs: Object.keys(this.PHOTO).map((k) => pick('bg', k, this.PHOTO[k].label, '', { img: this.PHOTO[k].th, pos: '50% 50%' })).concat(s.pic ? [pick('bg', 'own', 'My picture', '', { img: s.pic, pos: '50% 50%' })] : []),
+      recs: [pick('rec', 'husary', 'Al-Husary', 'The whole Quran'  ), pick('rec', 'ayyub', 'Muhammad Ayyub', 'Juz Amma, Al-Kahf, Ya-Sin, Ar-Rahman, Al-Mulk. Al-Husary for the rest'  )]
+    };
+
+    return {
+      sp, sk: { word: () => this.nextWord(), ayah: () => this.nextAyah() },
+      sunOp: (s.bgB / 100).toFixed(2),
+      dimOp: ((100 - s.bgB) / 100 * 0.94).toFixed(3), txV: (0.4 + b * 0.006).toFixed(3), bkV: s.bgB / 100, glV: (b * 0.005).toFixed(3),
+      onMove: (e) => { this.mx = e.clientX / window.innerWidth * 2 - 1; this.my = e.clientY / window.innerHeight * 2 - 1; },
+      onLeave: () => { this.mx = 0; this.my = 0; },
+      tabs: this.TABS.map((x, i) => x && ({ label: x.label, d1: x.icon[0], d2: x.icon[1], cls: i === s.tab ? 'hv-tab on' : 'hv-tab', sel: i === s.tab ? 'true' : 'false', pick: () => this.pick(i) })).filter(Boolean),
+      indL: s.indL, indW: s.indW,
+      addGoal: (e) => this.openSetup(e),
+      streak: s.streak, points: s.points.toLocaleString('en-US'), ptCls: par(s.pw, 'ptA', 'ptB'),
+      w0: s.win === 0, w1: s.win === 1, w3: s.win === 3,
+      winCls: 'hv-win hv-glass' + (s.wout ? ' wout' : s.swN ? ' wsw' : ''),
+      dl0: dl(0), dl1: dl(1), dl2: dl(2), dl3: dl(3), dl4: dl(4), dl5: dl(5), dl6: dl(6),
+      hud, hudName: at0 ? 'Surah ' + nm(at0) : poT, hudMeta: (!at0 ? '' : wDone ? 'Next: ' : 'Today: ') + (at0 || !po ? poT : 'Khatm complete'),
+      s0: { stat: wPct + '% of the Quran', pct: wPct, w: wPct + '%', sub: (wDone && at0 ? 'Done · next is ' : '') + poT, cls: 'hv-pill' + (wDone ? '' : ' mint'), label: wDone ? (s.rUndo ? 'Undo' : 'Done ✓') : po && po.over ? 'Start again' : 'Mark as read', mark: (e) => { if (!e || !(e.detail > 1)) this.markWird(); } },
+      s3: { sub: s.rQ.length ? 'Recite them, then mark them done' : 'Nothing marked yet', mark: () => this.revAll() }, su, lk, rd, tc, uiCls: 'hv-ui' + (s.step || s.look || s.fs ? ' asking' : ''), clock: s.clock, txCls: s.tx ? 'tx' : '',
+      expD: s.tx ? 'M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7' : 'M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7',
+      tileAria: s.tx ? 'Shrink the reading view' : 'Expand the reading view', tileExp: s.tx ? 'true' : 'false',
+      toggleTile: () => { const el = document.querySelector('.hv-ayat'); if (el) el.scrollTop = 0; this.setState({ tx: !s.tx }); },
+      k, gear: (e) => this.openSetup(e),
+      ringCls: 'hv-ring' + (on ? '' : ' off'),
+      dialAria: 'Daily pace dial, ' + v + ' ' + k.unit + ' a day. ' + k.finish,
+      dDown: (e) => this.dDown(e), dMove: (e) => { if (this.drag) this.dialPos(e); }, dUp: () => this.dUp(),
+      dKey: (e) => this.setVal(+e.target.value),
+      tickLit, tickDim, dash: (t * 100).toFixed(2) + ' 100',
+      knobX: (130 + 104 * Math.sin(rad(kd))).toFixed(2), knobY: (130 - 104 * Math.cos(rad(kd))).toFixed(2),
+      pwCls: 'hv-pw' + (on ? ' on' : ''), pwOn: on ? 'true' : 'false', togglePw: () => this.togglePw(),
+      fillW: Math.max(18, b) + '%', bnC: b >= 30 ? '#0b3b35' : '#ffffff', back: s.bgB, fillB: Math.max(18, s.bgB) + '%', bkC: s.bgB >= 84 ? '#0b3b35' : '#ffffff', bkN: s.bgB >= 50 ? '#0b3b35' : '#ffffff', setBack: (e) => this.setState({ bgB: +e.target.value }), bright: b, bvC: b >= 84 ? '#0b3b35' : '#ffffff',
+      setBright: (e) => { cancelAnimationFrame(this.tw.bright); this.setState({ bright: +e.target.value }); },
+      kp, hz, hp, hzT, hzP: this.pace(1), hr, rv, hrP: this.pace(3),
+      toastCls: 'hv-toast hv-glass' + (s.toastOn ? ' show' : ''), toast: s.toast
+    };
+  }
+}
+</script>
+</body>
+</html>
